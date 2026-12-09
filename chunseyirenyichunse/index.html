@@ -1,0 +1,903 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>春色伊人_春色伊人女装品牌_春色伊人东方美学穿搭</title>
+<meta name="description" content="春色伊人专注东方美学女装与生活美学，提供春色伊人新品系列、面料工艺解析、穿搭指南与品牌故事，传递柔雅从容的当代女性气质。">
+<meta name="keywords" content="春色伊人,春色伊人女装,东方美学穿搭,春色伊人品牌">
+<meta name="theme-color" content="#3f6b5c">
+<link rel="canonical" href="https://www.chunseyiren.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "春色伊人",
+  "alternateName": "Chunse Yiren",
+  "url": "https://www.chunseyiren.example/",
+  "description": "春色伊人是以东方美学为灵感的当代女装与生活美学品牌，主张柔雅、从容、内敛的穿着表达。",
+  "slogan": "以春色为衣，与伊人同行",
+  "foundingDate": "2014",
+  "areaServed": "中国",
+  "sameAs": ["https://weibo.com/chunseyiren", "https://www.xiaohongshu.com/chunseyiren"]
+}
+</script>
+<style>
+  :root{
+    --brand:#3f6b5c;
+    --brand-deep:#2c4d42;
+    --brand-soft:#8fb7a5;
+    --accent:#c9744f;
+    --accent-soft:#f0d9cd;
+    --ink:#22302b;
+    --ink-2:#4c5a55;
+    --line:#dde5e0;
+    --bg:#f4f7f5;
+    --card:#ffffff;
+    --radius:16px;
+    --shadow:0 10px 30px rgba(34,48,43,.08);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:16px;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand-deep);text-decoration:none;}
+  a:hover,a:focus-visible{color:var(--accent);}
+  :focus-visible{outline:2px solid var(--accent);outline-offset:3px;}
+  .wrap{width:min(1180px,92vw);margin:0 auto;}
+  .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);}
+
+  /* 顶部导航 */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(244,247,245,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0;}
+  .logo{display:flex;align-items:center;gap:.55rem;font-size:1.22rem;font-weight:700;letter-spacing:.12em;color:var(--brand-deep);}
+  .logo .mark{
+    width:34px;height:34px;flex:0 0 34px;border-radius:50%;
+    background:radial-gradient(circle at 32% 30%,#a8d0bd,#3f6b5c 70%);
+    display:grid;place-items:center;color:#fff;font-size:.78rem;letter-spacing:0;font-weight:600;
+  }
+  nav.main ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0;font-size:.94rem;}
+  nav.main a{padding:.25rem 0;border-bottom:2px solid transparent;transition:border-color .2s,color .2s;}
+  nav.main a:hover,nav.main a:focus-visible{border-bottom-color:var(--accent);color:var(--accent);}
+  .nav-tools{display:flex;align-items:center;gap:.6rem;}
+  .search-box{display:flex;align-items:center;gap:.35rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.32rem .6rem;}
+  .search-box input{
+    border:0;outline:0;font:inherit;font-size:.86rem;width:7.6rem;background:transparent;color:var(--ink);
+  }
+  .search-box button{
+    border:0;background:var(--brand);color:#fff;border-radius:999px;
+    padding:.22rem .7rem;font-size:.8rem;cursor:pointer;transition:background .2s;
+  }
+  .search-box button:hover{background:var(--accent);}
+  .menu-toggle{
+    display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+    width:42px;height:38px;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:4px;
+  }
+  .menu-toggle span{display:block;width:18px;height:2px;background:var(--brand-deep);border-radius:2px;transition:transform .25s,opacity .25s;}
+  .menu-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg);}
+  .menu-toggle[aria-expanded="true"] span:nth-child(2){opacity:0;}
+  .menu-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg);}
+
+  @media (max-width:900px){
+    header.site{position:sticky;}
+    .menu-toggle{display:flex;}
+    nav.main{
+      display:none;position:absolute;left:0;right:0;top:100%;
+      background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    }
+    nav.main.open{display:block;}
+    nav.main ul{flex-direction:column;gap:0;padding:.5rem 5vw 1rem;}
+    nav.main li{border-bottom:1px dashed var(--line);}
+    nav.main a{display:block;padding:.75rem 0;}
+    .search-box{width:100%;}
+    .search-box input{width:100%;}
+    .nav-bar{flex-wrap:wrap;}
+    .nav-tools{order:3;width:100%;}
+  }
+
+  /* Hero */
+  .hero{
+    position:relative;color:#fff;overflow:hidden;
+    background:linear-gradient(120deg,#2c4d42 0%,#3f6b5c 46%,#7ba893 100%);
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;
+    background:radial-gradient(circle at 82% 18%,rgba(240,217,205,.34),transparent 52%);
+    pointer-events:none;
+  }
+  .hero-inner{
+    position:relative;z-index:1;
+    display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;
+    padding:4.2rem 0 4.6rem;
+  }
+  .hero h1{font-size:clamp(1.8rem,4.4vw,3rem);line-height:1.28;margin:.4rem 0 1rem;letter-spacing:.02em;}
+  .hero .eyebrow{
+    display:inline-block;font-size:.78rem;letter-spacing:.32em;
+    border:1px solid rgba(255,255,255,.5);border-radius:999px;padding:.3rem 1rem;
+  }
+  .hero p{color:#e7f0eb;max-width:36rem;margin:0 0 1.6rem;}
+  .btn-row{display:flex;flex-wrap:wrap;gap:.8rem;}
+  .btn{
+    display:inline-flex;align-items:center;gap:.4rem;border-radius:999px;
+    padding:.72rem 1.6rem;font-size:.94rem;font-weight:600;cursor:pointer;
+    border:1px solid transparent;transition:transform .2s,background .2s,color .2s,box-shadow .2s;
+  }
+  .btn-solid{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(201,116,79,.35);}
+  .btn-solid:hover{background:#b6613d;transform:translateY(-2px);color:#fff;}
+  .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.62);}
+  .btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;transform:translateY(-2px);}
+  .hero-figure{
+    border-radius:22px;overflow:hidden;box-shadow:0 22px 48px rgba(0,0,0,.28);
+    border:1px solid rgba(255,255,255,.24);
+  }
+  .hero-figure img{aspect-ratio:4/5;object-fit:cover;width:100%;}
+  @media (max-width:860px){
+    .hero-inner{grid-template-columns:1fr;padding:2.8rem 0 3.2rem;gap:1.8rem;}
+    .hero-figure img{aspect-ratio:16/11;}
+  }
+
+  /* 通用区块 */
+  section{padding:3.6rem 0;}
+  section:nth-of-type(even){background:#fff;}
+  .sec-head{max-width:44rem;margin-bottom:2rem;}
+  .sec-head .kicker{
+    font-size:.76rem;letter-spacing:.26em;color:var(--accent);font-weight:700;
+  }
+  .sec-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:.35rem 0 .7rem;color:var(--brand-deep);letter-spacing:.02em;}
+  .sec-head p{margin:0;color:var(--ink-2);font-size:.97rem;}
+
+  /* 品牌故事 */
+  .story-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center;}
+  .story-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+  .story-figure img{aspect-ratio:5/4;object-fit:cover;width:100%;}
+  .story-text h3{font-size:1.12rem;color:var(--brand-deep);margin:1.4rem 0 .45rem;}
+  .story-text h3:first-child{margin-top:0;}
+  .story-text p{margin:0 0 .8rem;color:var(--ink-2);font-size:.96rem;}
+  .stat-row{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.4rem;}
+  .stat strong{display:block;font-size:1.5rem;color:var(--accent);line-height:1.2;}
+  .stat span{font-size:.82rem;color:var(--ink-2);}
+  @media (max-width:820px){.story-grid{grid-template-columns:1fr;}}
+
+  /* 系列卡片 */
+  .toolbar{
+    display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;
+    margin-bottom:1.6rem;
+  }
+  .tag-btn{
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);
+    border-radius:999px;padding:.42rem 1.05rem;font-size:.86rem;cursor:pointer;
+    transition:background .2s,color .2s,border-color .2s;
+  }
+  .tag-btn:hover{border-color:var(--brand-soft);color:var(--brand-deep);}
+  .tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+  .filter-note{font-size:.82rem;color:var(--ink-2);margin:0 0 1.2rem;}
+
+  .card-grid{
+    display:grid;grid-template-columns:repeat(auto-fill,minmax(268px,1fr));gap:1.5rem;
+  }
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;display:flex;flex-direction:column;
+    transition:transform .25s,box-shadow .25s,border-color .25s;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand-soft);}
+  .card .thumb{position:relative;overflow:hidden;background:#e8efeb;}
+  .card .thumb img{aspect-ratio:4/3;object-fit:cover;width:100%;transition:transform .5s;}
+  .card:hover .thumb img{transform:scale(1.05);}
+  .card .chip{
+    position:absolute;left:.7rem;top:.7rem;background:rgba(255,255,255,.92);
+    color:var(--brand-deep);font-size:.72rem;letter-spacing:.08em;
+    padding:.16rem .6rem;border-radius:999px;
+  }
+  .card-body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;flex:1;}
+  .card-body h3{font-size:1.03rem;margin:0 0 .4rem;color:var(--brand-deep);}
+  .card-body p{margin:0 0 .85rem;font-size:.9rem;color:var(--ink-2);flex:1;}
+  .card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.8rem;color:var(--ink-2);}
+  .like-btn{
+    border:1px solid var(--line);background:#fff;border-radius:999px;
+    padding:.26rem .7rem;font-size:.8rem;cursor:pointer;color:var(--ink-2);
+    display:inline-flex;align-items:center;gap:.3rem;transition:all .2s;
+  }
+  .like-btn:hover{border-color:var(--accent-soft);color:var(--accent);}
+  .like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#a8562f;font-weight:600;}
+
+  /* 面料工艺 */
+  .craft-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.3rem;}
+  .craft{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.4rem 1.3rem;transition:box-shadow .25s,transform .25s;
+  }
+  .craft:hover{box-shadow:var(--shadow);transform:translateY(-3px);}
+  .craft .num{font-size:.78rem;letter-spacing:.2em;color:var(--accent);font-weight:700;}
+  .craft h3{font-size:1rem;margin:.5rem 0 .45rem;color:var(--brand-deep);}
+  .craft p{margin:0;font-size:.9rem;color:var(--ink-2);}
+
+  /* 穿搭指南 / 文章 */
+  .guide-layout{display:grid;grid-template-columns:1.5fr 1fr;gap:2rem;align-items:start;}
+  .article-lead{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;}
+  .article-lead img{aspect-ratio:16/9;object-fit:cover;width:100%;}
+  .article-lead .body{padding:1.3rem 1.4rem 1.5rem;}
+  .article-lead h3{margin:.1rem 0 .55rem;font-size:1.15rem;color:var(--brand-deep);}
+  .article-lead p{margin:0 0 .8rem;color:var(--ink-2);font-size:.94rem;}
+  .side-list{display:flex;flex-direction:column;gap:.85rem;}
+  .side-item{
+    background:#fff;border:1px solid var(--line);border-radius:12px;
+    padding:.85rem 1rem;font-size:.9rem;transition:border-color .2s,background .2s;
+  }
+  .side-item:hover{border-color:var(--brand-soft);background:#fbfdfc;}
+  .side-item h4{margin:0 0 .25rem;font-size:.95rem;color:var(--brand-deep);}
+  .side-item p{margin:0;font-size:.83rem;color:var(--ink-2);}
+  @media (max-width:820px){.guide-layout{grid-template-columns:1fr;}}
+
+  /* 用户心声 */
+  .voice-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.3rem;}
+  .voice{
+    background:#fff;border-left:3px solid var(--brand-soft);border-radius:12px;
+    padding:1.2rem 1.3rem;box-shadow:0 4px 16px rgba(34,48,43,.05);
+  }
+  .voice p{margin:0 0 .8rem;font-size:.93rem;color:var(--ink-2);}
+  .voice .who{font-size:.82rem;color:var(--brand-deep);font-weight:600;}
+  .voice .who span{font-weight:400;color:var(--ink-2);margin-left:.4rem;}
+
+  /* FAQ */
+  .faq{max-width:820px;margin:0 auto;}
+  .faq-item{border-bottom:1px solid var(--line);}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:0;cursor:pointer;
+    padding:1.1rem .2rem;font:inherit;font-size:1rem;font-weight:600;color:var(--brand-deep);
+    display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  }
+  .faq-q .ico{flex:0 0 auto;width:22px;height:22px;border-radius:50%;background:var(--brand-soft);color:#fff;
+    display:grid;place-items:center;font-size:.9rem;transition:transform .25s,background .25s;}
+  .faq-q[aria-expanded="true"] .ico{transform:rotate(45deg);background:var(--accent);}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+  .faq-a p{margin:0 0 1.1rem;font-size:.93rem;color:var(--ink-2);padding-right:1.6rem;}
+
+  /* 订阅 */
+  .cta{
+    background:linear-gradient(120deg,#3f6b5c,#5f8f7c);
+    color:#fff;border-radius:22px;padding:2.6rem clamp(1.3rem,4vw,3rem);
+    display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+  }
+  .cta h2{margin:0 0 .6rem;font-size:clamp(1.25rem,2.4vw,1.7rem);}
+  .cta p{margin:0;color:#e5efe9;font-size:.94rem;}
+  .subscribe{display:flex;gap:.5rem;flex-wrap:wrap;}
+  .subscribe input{
+    flex:1 1 12rem;border:0;border-radius:999px;padding:.78rem 1.1rem;font:inherit;font-size:.92rem;
+    color:var(--ink);outline:0;
+  }
+  .subscribe input:focus-visible{box-shadow:0 0 0 3px rgba(240,217,205,.7);}
+  .subscribe button{
+    border:0;border-radius:999px;padding:.78rem 1.5rem;font:inherit;font-size:.92rem;font-weight:600;
+    background:var(--accent);color:#fff;cursor:pointer;transition:background .2s,transform .2s;
+  }
+  .subscribe button:hover{background:#b6613d;transform:translateY(-1px);}
+  .form-msg{flex-basis:100%;font-size:.84rem;color:#fff;min-height:1.2rem;}
+  @media (max-width:780px){.cta{grid-template-columns:1fr;}}
+
+  /* 页脚 */
+  footer.site{
+    background:var(--brand-deep);color:#c9dcd3;padding:2.8rem 0 1.6rem;font-size:.9rem;
+  }
+  .foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:1.8rem;}
+  .foot-grid h3{font-size:.92rem;color:#fff;margin:0 0 .8rem;letter-spacing:.06em;}
+  .foot-grid ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.5rem;}
+  .foot-grid a{color:#c9dcd3;}
+  .foot-grid a:hover{color:#fff;}
+  .foot-brand p{margin:.4rem 0 1rem;color:#a9c3b7;font-size:.86rem;line-height:1.7;}
+  .foot-bottom{
+    border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.2rem;
+    display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;color:#9db8ac;font-size:.8rem;
+  }
+  @media (max-width:820px){.foot-grid{grid-template-columns:1fr 1fr;}}
+  @media (max-width:520px){.foot-grid{grid-template-columns:1fr;}}
+
+  /* 回到顶部 & Toast */
+  .back-top{
+    position:fixed;right:1.1rem;bottom:1.3rem;z-index:60;
+    width:44px;height:44px;border-radius:50%;border:0;cursor:pointer;
+    background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow);
+    opacity:0;visibility:hidden;transform:translateY(10px);
+    transition:opacity .25s,transform .25s,visibility .25s,background .2s;
+  }
+  .back-top.show{opacity:1;visibility:visible;transform:none;}
+  .back-top:hover{background:var(--accent);}
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,16px);
+    background:var(--ink);color:#fff;padding:.68rem 1.3rem;border-radius:999px;
+    font-size:.88rem;z-index:80;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+    box-shadow:0 12px 28px rgba(0,0,0,.24);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="春色伊人 首页">
+      <span class="mark" aria-hidden="true">春</span>
+      <span>春色伊人</span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#story">品牌故事</a></li>
+        <li><a href="#series">系列新品</a></li>
+        <li><a href="#craft">面料工艺</a></li>
+        <li><a href="#guide">穿搭指南</a></li>
+        <li><a href="#voice">伊人心声</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <div class="search-box" role="search">
+        <label class="sr-only" for="siteSearch">搜索春色伊人系列</label>
+        <input id="siteSearch" type="search" placeholder="搜索系列或关键词" autocomplete="off">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">东方美学 · 当代女装</span>
+        <h1 id="hero-title">春色伊人：以春色为衣，与伊人同行</h1>
+        <p>春色伊人诞生于江南的暮春时节，取“春色”之柔、“伊人”之雅，将东方色彩与当代剪裁融合。我们相信，一件衣服不必喧哗，也能让穿的人被看见——那是属于春色伊人式的从容与温柔。</p>
+        <div class="btn-row">
+          <a class="btn btn-solid" href="#series">浏览当季系列</a>
+          <a class="btn btn-ghost" href="#story">了解品牌故事</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=900&q=70" alt="春色伊人品牌春季主视觉，身着浅绿中式连衣裙的模特站在庭院里" width="900" height="1125" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 品牌故事 -->
+  <section id="story" aria-labelledby="story-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">BRAND STORY</span>
+        <h2 id="story-title">从一件素色衬衫开始的春色伊人</h2>
+        <p>十二年时间，春色伊人从一间江南小工作室，走到今天被更多女性认识的东方美学女装品牌。</p>
+      </div>
+      <div class="story-grid">
+        <figure class="story-figure">
+          <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=900&q=70" alt="春色伊人工作室内的衣架与陈列，展示品牌成衣设计与样衣" width="900" height="720" loading="lazy">
+        </figure>
+        <div class="story-text">
+          <h3>缘起：把春天穿在身上</h3>
+          <p>2014 年春，创始人林知微在苏州老城的巷子里支起一张裁衣台。她做了一件近乎素净的浅豆绿衬衫，长而松的袖口在风里轻轻晃动。朋友说，穿上它像是把苏州的春天披在了肩上。那句随口的赞美，成了春色伊人最早的名字。</p>
+          <h3>坚持：慢一点的成衣</h3>
+          <p>春色伊人不追每周上新的节奏，一年只做四季系列。每季先定色彩，再定面料，最后才是版型。我们坚持版型师亲自试穿、记录每一处肩线与腰线的偏差，让“宽松”不等于“没有轮廓”，让“东方”不生硬地停在意象里。</p>
+          <h3>主张：柔雅，是一种力量</h3>
+          <p>在春色伊人的理解里，柔不是退让，雅也不是距离感。真正被记住的女性气质，往往是安静的、笃定的、有自己的节奏的。我们希望通过剪裁与色彩，把这种从容交给每一位穿着者。</p>
+          <div class="stat-row">
+            <div class="stat"><strong>2014</strong><span>品牌创立年份</span></div>
+            <div class="stat"><strong>48</strong><span>季系列作品</span></div>
+            <div class="stat"><strong>27</strong><span>长期合作面料工坊</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 系列新品 -->
+  <section id="series" aria-labelledby="series-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">COLLECTIONS</span>
+        <h2 id="series-title">春色伊人当季系列：五种春色的打开方式</h2>
+        <p>从“柳烟初绿”到“藕荷微澜”，每个系列对应一种东方色彩与一种日常场景，点击标签可筛选你关心的方向。</p>
+      </div>
+
+      <div class="toolbar" role="group" aria-label="系列筛选">
+        <button class="tag-btn active" data-filter="all" aria-pressed="true">全部系列</button>
+        <button class="tag-btn" data-filter="daily" aria-pressed="false">日常通勤</button>
+        <button class="tag-btn" data-filter="travel" aria-pressed="false">出行度假</button>
+        <button class="tag-btn" data-filter="ceremony" aria-pressed="false">轻礼场合</button>
+        <button class="tag-btn" data-filter="art" aria-pressed="false">艺术居所</button>
+      </div>
+      <p class="filter-note" id="filterNote" aria-live="polite">当前展示全部 6 个系列。</p>
+
+      <div class="card-grid" id="cardGrid">
+
+        <article class="card" data-cat="daily">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=800&q=70" alt="春色伊人柳烟初绿系列浅绿连衣裙，模特在自然光下伫立" width="800" height="600" loading="lazy">
+            <span class="chip">柳烟初绿</span>
+          </div>
+          <div class="card-body">
+            <h3>柳烟初绿 · 日常通勤系列</h3>
+            <p>以初春柳芽的青绿为基调，用垂坠感面料做成 A 字中长裙，配一枚低调的同色系盘扣。适合办公室与周末咖啡厅之间的无缝切换。</p>
+            <div class="card-meta">
+              <span>2026 春夏 · 通勤</span>
+              <button class="like-btn" data-count="128"><span class="ico" aria-hidden="true">♡</span><span class="num">128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="ceremony">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=800&q=70" alt="春色伊人藕荷微澜系列淡紫色长裙，用于轻礼场合的穿搭展示" width="800" height="600" loading="lazy">
+            <span class="chip">藕荷微澜</span>
+          </div>
+          <div class="card-body">
+            <h3>藕荷微澜 · 轻礼场合系列</h3>
+            <p>淡紫偏灰的藕荷色，缎面与天丝混纺带来极轻的光泽。领口留白与一条细带是全部装饰，适合婚礼观礼、艺术展开幕与晚宴。</p>
+            <div class="card-meta">
+              <span>2026 春夏 · 轻礼</span>
+              <button class="like-btn" data-count="214"><span class="ico" aria-hidden="true">♡</span><span class="num">214</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="travel">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=800&q=70" alt="春色伊人远山青系列亚麻衬衫裙，模特在户外旅行场景中" width="800" height="600" loading="lazy">
+            <span class="chip">远山青</span>
+          </div>
+          <div class="card-body">
+            <h3>远山青 · 出行度假系列</h3>
+            <p>取远山雾霭的灰青色，亚麻与棉的混纺织成宽松衬衫裙，可束腰也可敞开当外层。轻盈、耐皱，是长途旅行里最不费心的那件衣服。</p>
+            <div class="card-meta">
+              <span>2026 春夏 · 出行</span>
+              <button class="like-btn" data-count="176"><span class="ico" aria-hidden="true">♡</span><span class="num">176</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="daily">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=800&q=70" alt="春色伊人半城杏花系列杏色针织上衣搭配长裤的日常穿搭" width="800" height="600" loading="lazy">
+            <span class="chip">半城杏花</span>
+          </div>
+          <div class="card-body">
+            <h3>半城杏花 · 日常通勤系列</h3>
+            <p>杏色并非甜腻的粉，而是带一点米调的暖白。细针距针织上衣搭配同系高腰长裤，能把肤色衬得柔和，也适合叠穿在大衣里面。</p>
+            <div class="card-meta">
+              <span>2026 春夏 · 通勤</span>
+              <button class="like-btn" data-count="93"><span class="ico" aria-hidden="true">♡</span><span class="num">93</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="art">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?auto=format&fit=crop&w=800&q=70" alt="春色伊人墨池听雨系列深青灰长外套，模特在室内艺术空间" width="800" height="600" loading="lazy">
+            <span class="chip">墨池听雨</span>
+          </div>
+          <div class="card-body">
+            <h3>墨池听雨 · 艺术居所系列</h3>
+            <p>深青灰的薄呢外套，剪裁略松，肩线圆润。它更像一件随身的小空间，适合在书店、画廊、工作室里穿着，安静地和环境待在一起。</p>
+            <div class="card-meta">
+              <span>2026 秋冬 · 艺术</span>
+              <button class="like-btn" data-count="88"><span class="ico" aria-hidden="true">♡</span><span class="num">88</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="travel">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1495385794356-15371f348c31?auto=format&fit=crop&w=800&q=70" alt="春色伊人芦花浅水系列浅卡其长裙，模特在海边度假出行" width="800" height="600" loading="lazy">
+            <span class="chip">芦花浅水</span>
+          </div>
+          <div class="card-body">
+            <h3>芦花浅水 · 出行度假系列</h3>
+            <p>浅卡其与雾白的过渡色，泡泡纱质感让裙摆在风中保持蓬松。海边、古镇、露营地都不会显得突兀，是春色伊人最受回访的度假单品之一。</p>
+            <div class="card-meta">
+              <span>2026 春夏 · 出行</span>
+              <button class="like-btn" data-count="152"><span class="ico" aria-hidden="true">♡</span><span class="num">152</span></button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 面料工艺 -->
+  <section id="craft" aria-labelledby="craft-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">MATERIAL &amp; CRAFT</span>
+        <h2 id="craft-title">支撑春色伊人的四件小事</h2>
+        <p>颜色是第一眼，版型是第二眼，真正决定一件衣服能否被反复穿起的，是没人细看却处处存在的工艺。</p>
+      </div>
+      <div class="craft-grid">
+        <div class="craft">
+          <div class="num">01</div>
+          <h3>选色：从自然里取色</h3>
+          <p>春色伊人的色卡不来自流行趋势，而来自江南四季实景采样——柳芽、杏花、远山、芦花。每次定色都要在不同光线下比对，确保成衣在室内与日光下都不失准。</p>
+        </div>
+        <div class="craft">
+          <div class="num">02</div>
+          <h3>面料：透气大于光泽</h3>
+          <p>以桑蚕丝、天丝、精梳棉与亚麻为主，兼顾垂坠与透气。我们尽量避免过度涂层与硬挺后整理，让面料保留自己的呼吸感，也让衣服随穿着时间变得更柔软。</p>
+        </div>
+        <div class="craft">
+          <div class="num">03</div>
+          <h3>版型：松而有骨</h3>
+          <p>东方审美的舒展，需要在剪裁里给身体留余量。春色伊人的版型师会在肩胛、腰侧、下摆各留出恰好的活动空间，让轮廓清晰，但从不束缚。</p>
+        </div>
+        <div class="craft">
+          <div class="num">04</div>
+          <h3>细节：克制的装饰</h3>
+          <p>一枚手缝盘扣、一道暗门襟、一条内里包边，都是收敛的。春色伊人相信装饰不该抢走穿者的注意力，它只需在近距离被看见时，让人会心一笑。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 穿搭指南 -->
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">STYLE GUIDE</span>
+        <h2 id="guide-title">春色伊人穿搭指南：把东方色穿进日常</h2>
+        <p>这一份指南写给正在寻找自己节奏的女性。你可以照做，也可以只取其中一点，穿得像自己才是最终目的。</p>
+      </div>
+      <div class="guide-layout">
+        <article class="article-lead">
+          <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=1000&q=70" alt="春色伊人穿搭指南封面，模特身着东方色彩长裙在窗边阅读" width="1000" height="562" loading="lazy">
+          <div class="body">
+            <h3>三色原则：让春色成为主角</h3>
+            <p>东方色彩最怕花。整套搭配控制在三种颜色以内，以一件主色单品（如柳烟初绿长裙）定调，其余用雾白、燕麦、深青灰做背景，层次立刻清晰。若想再加一点趣味，可以把第三色放在丝巾、鞋子或包袋上。</p>
+            <h3>松紧对照：宽处的留白与窄处的收束</h3>
+            <p>宽松的外套配一条合身的直筒裤，或一件垂坠的长裙配露出脚踝的平底鞋。春色伊人并不主张“全部宽松”，而是让身体在某处被确认——手腕、脚踝、腰线，任选其一即可。</p>
+            <h3>场景切换：一件外套的距离</h3>
+            <p>从通勤到晚餐，只需在肩上加一件墨池听雨薄呢外套，或把腰间的和风系带解开。春色伊人的成衣设计尽量让叠穿成立，让同一件衣服在不同光线里被重新认识。</p>
+            <div class="card-meta" style="margin-top:.6rem;">
+              <span>春色伊人编辑部 · 2026/11</span>
+              <button class="like-btn" data-count="67"><span class="ico" aria-hidden="true">♡</span><span class="num">67</span></button>
+            </div>
+          </div>
+        </article>
+        <aside class="side-list" aria-label="更多穿搭短文">
+          <div class="side-item">
+            <h4>如何挑一件适合自己的青绿</h4>
+            <p>偏黄肤色选带灰的豆绿，冷白皮可尝试更深的远山青，避免高饱和荧光绿。</p>
+          </div>
+          <div class="side-item">
+            <h4>通勤包袋与春色的配比</h4>
+            <p>长裙配短柄手提包更显利落；浅色着装可选深青灰皮质，压住轻盈感。</p>
+          </div>
+          <div class="side-item">
+            <h4>春日叠穿的三层公式</h4>
+            <p>贴肤针织 + 衬衫裙 + 薄外套，颜色由浅到深，温度与层次同步变化。</p>
+          </div>
+          <div class="side-item">
+            <h4>换季清洗与收纳建议</h4>
+            <p>丝类手洗后阴干，亚麻可低温熨烫；收纳时避免与深色牛仔长期接触。</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 用户心声 -->
+  <section id="voice" aria-labelledby="voice-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">VOICES</span>
+        <h2 id="voice-title">穿春色伊人的她们</h2>
+        <p>来自不同城市、不同职业的穿着反馈，被整理在这里。它们既是评价，也是下一次设计的起点。</p>
+      </div>
+      <div class="voice-grid">
+        <div class="voice">
+          <p>“柳烟初绿那条裙子是我通勤穿得最多的一件，开会、见客户都不会显得太强或太软，配白衬衫刚刚好。”</p>
+          <div class="who">林小满<span>上海 · 品牌策划</span></div>
+        </div>
+        <div class="voice">
+          <p>“藕荷微澜系列我去参加朋友的婚礼穿的，颜色在灯光下很舒服，拍照也不会抢新娘的风头。”</p>
+          <div class="who">周若安<span>杭州 · 摄影师</span></div>
+        </div>
+        <div class="voice">
+          <p>“出差时带的远山青衬衫裙，皱了也不难看，反过来更自然。春色伊人的版型对不高的人也挺友好。”</p>
+          <div class="who">陈清和<span>成都 · 自由讲师</span></div>
+        </div>
+        <div class="voice">
+          <p>“我给妈妈挑了一件半城杏花的针织衫，她说又轻又暖，穿去跳广场舞也有人问在哪买的。”</p>
+          <div class="who">何知秋<span>苏州 · 设计师</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head" style="text-align:center;margin-left:auto;margin-right:auto;">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">关于春色伊人，你可能想知道</h2>
+        <p>以下是回访中频率最高的问题，点击即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>春色伊人的尺码偏大还是偏小？</span>
+            <span class="ico" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            <p>春色伊人的版型整体宽松，但肩线与腰线经过调整，建议按平时尺码选择即可。若你在两个尺码之间犹豫，通勤类选择小一码、度假宽松款选择大一码会更接近你想要的状态。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>东方色彩是否适合所有肤色？</span>
+            <span class="ico" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            <p>春色伊人的色卡整体带灰度，对多数肤色相对友好。偏暖肤色更适合半城杏花、芦花浅水这类米调色；偏冷肤色可尝试远山青与墨池听雨。建议在自然光下比对色卡后再决定。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>面料含丝类单品如何日常打理？</span>
+            <span class="ico" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            <p>建议手洗或使用洗衣机的丝类程序，水温不超过 30 度，避免暴晒与烘干。晾至半干时垫布低温熨烫，可保持面料原本的柔和光泽。亚麻系列则可正常洗涤，自然晾干即可。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>春色伊人多久上新一次？</span>
+            <span class="ico" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            <p>春色伊人坚持四季系列，每年上新四个主要节点，每个系列包含 6 至 10 款成衣。部分经典色会以补款方式回归，但不会为了上新频率牺牲工艺周期。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅 -->
+  <section aria-labelledby="sub-title">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="sub-title">订阅春色伊人季刊</h2>
+          <p>每季一封，包含新系列预览、面料手记与搭配灵感。我们不发促销邮件，只分享值得慢读的内容。</p>
+        </div>
+        <form class="subscribe" id="subForm" novalidate>
+          <label class="sr-only" for="subEmail">邮箱地址</label>
+          <input id="subEmail" type="email" placeholder="请输入你的邮箱" required>
+          <button type="submit">订阅</button>
+          <p class="form-msg" id="subMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <h3>春色伊人</h3>
+        <p>以春色为衣，与伊人同行。春色伊人是以东方美学为灵感的当代女装与生活美学品牌，坚持四季一序的慢节奏成衣。</p>
+        <p>关注我们，获取新系列与穿搭内容。</p>
+      </div>
+      <div>
+        <h3>品牌</h3>
+        <ul>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#craft">面料工艺</a></li>
+          <li><a href="#voice">伊人心声</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>系列</h3>
+        <ul>
+          <li><a href="#series">当季系列</a></li>
+          <li><a href="#series">日常通勤</a></li>
+          <li><a href="#series">出行度假</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务</h3>
+        <ul>
+          <li><a href="#faq">尺码与打理</a></li>
+          <li><a href="#guide">穿搭指南</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 春色伊人 CHUNSE YIREN · 保留所有权利</span>
+      <span>东方美学，柔雅从容</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var menuToggle = document.getElementById('menuToggle');
+  var mainNav = document.getElementById('mainNav');
+  if (menuToggle && mainNav) {
+    menuToggle.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('open');
+      menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    mainNav.addEventListener('click', function(e){
+      if (e.target.tagName === 'A' && window.innerWidth <= 900) {
+        mainNav.classList.remove('open');
+        menuToggle.setAttribute('aria-expanded', 'false');
+      }
+    });
+  }
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if(!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞：数字变化 + 状态 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var icoEl = btn.querySelector('.ico');
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var count = parseInt(numEl.textContent, 10) || base;
+      var liked = btn.classList.toggle('liked');
+      numEl.textContent = liked ? count + 1 : Math.max(base, count - 1);
+      icoEl.textContent = liked ? '♥' : '♡';
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已收藏这一篇，谢谢你的喜欢' : '已取消收藏');
+    });
+  });
+
+  /* 系列筛选 */
+  var filterBtns = document.querySelectorAll('.tag-btn');
+  var cards = document.querySelectorAll('#cardGrid .card');
+  var filterNote = document.getElementById('filterNote');
+  var labelMap = {all:'全部系列', daily:'日常通勤', travel:'出行度假', ceremony:'轻礼场合', art:'艺术居所'};
+
+  function applyFilter(key){
+    var visible = 0;
+    cards.forEach(function(card){
+      var match = (key === 'all') || (card.getAttribute('data-cat') === key);
+      card.style.display = match ? '' : 'none';
+      if(match) visible++;
+    });
+    filterBtns.forEach(function(b){
+      var on = b.getAttribute('data-filter') === key;
+      b.classList.toggle('active', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    if(filterNote){
+      filterNote.textContent = '当前展示' + labelMap[key] + ' ' + visible + ' 个系列。';
+    }
+  }
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      applyFilter(btn.getAttribute('data-filter'));
+    });
+  });
+
+  /* 搜索实时过滤 */
+  var searchInput = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+
+  function runSearch(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    if(!q){
+      applyFilter('all');
+      showToast('已还原全部系列');
+      return;
+    }
+    var visible = 0;
+    cards.forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var match = text.indexOf(q) !== -1;
+      card.style.display = match ? '' : 'none';
+      if(match) visible++;
+    });
+    if(filterNote){
+      filterNote.textContent = visible > 0
+        ? '搜索“' + q + '”，为你找到 ' + visible + ' 个相关系列。'
+        : '搜索“' + q + '”，暂未找到相关系列，可尝试“通勤”“度假”“藕荷”等词。';
+    }
+    filterBtns.forEach(function(b){ b.classList.remove('active'); b.setAttribute('aria-pressed','false'); });
+  }
+  if(searchBtn){
+    searchBtn.addEventListener('click', runSearch);
+  }
+  if(searchInput){
+    searchInput.addEventListener('input', function(){
+      if(searchInput.value.trim() === ''){ applyFilter('all'); }
+    });
+    searchInput.addEventListener('keydown', function(e){
+      if(e.key === 'Enter'){ e.preventDefault(); runSearch(); }
+    });
+  }
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      var panel = q.nextElementSibling;
+      document.querySelectorAll('.faq-q').forEach(function(other){
+        if(other !== q){
+          other.setAttribute('aria-expanded','false');
+          var p = other.nextElementSibling;
+          if(p) p.style.maxHeight = null;
+        }
+      });
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      if(panel){
+        panel.style.maxHeight = expanded ? null : (panel.scrollHeight + 'px');
+      }
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var subMsg = document.getElementById('subMsg');
+  if(subForm){
+    subForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      var email = document.getElementById('subEmail').value.trim();
+      var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+      if(!ok){
+        subMsg.textContent = '请填写一个有效的邮箱地址。';
+        subMsg.style.color = '#ffe1d1';
+        return;
+      }
+      subMsg.textContent = '订阅成功，下一期春色伊人季刊将寄到 ' + email;
+      subMsg.style.color = '#ffffff';
+      subForm.reset();
+    });
+  }
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ backTop.classList.add('show'); }
+    else{ backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
