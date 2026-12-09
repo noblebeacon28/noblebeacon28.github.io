@@ -1,0 +1,985 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>无忧润色51runse_中文论文润色服务_学术语言润色与投稿支持</title>
+<meta name="description" content="无忧润色51runse提供中文论文润色、学术语言润色、英文母语润色与投稿支持服务，资深编辑按学科匹配，助力科研作者提升文稿质量与投稿效率。">
+<meta name="keywords" content="无忧润色51runse,论文润色,学术润色,英文润色,投稿支持">
+<meta name="author" content="无忧润色51runse">
+<meta property="og:title" content="无忧润色51runse_中文论文润色服务_学术语言润色与投稿支持">
+<meta property="og:description" content="无忧润色51runse提供中文论文润色、学术语言润色、英文母语润色与投稿支持服务，资深编辑按学科匹配。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.51runse.example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "无忧润色51runse",
+  "url": "https://www.51runse.example.com/",
+  "description": "无忧润色51runse提供中文论文润色、学术语言润色、英文母语润色与投稿支持服务。",
+  "foundingDate": "2016-05-18",
+  "areaServed": "CN",
+  "knowsAbout": ["论文润色", "学术润色", "英文润色", "投稿支持", "语言编辑"],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+86-400-000-5100",
+    "contactType": "customer service",
+    "availableLanguage": ["zh-CN", "en"]
+  }
+}
+</script>
+<style>
+  :root{
+    --brand:#1d5f8a;
+    --brand-dark:#123f5c;
+    --brand-light:#e3eff7;
+    --accent:#c96b2b;
+    --accent-light:#fbeade;
+    --ink:#1f2a30;
+    --muted:#5a6a74;
+    --line:#d6e2ea;
+    --bg:#f5f9fc;
+    --card:#ffffff;
+    --radius:14px;
+    --shadow:0 8px 24px rgba(22,58,84,.08);
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:clamp(15px,1.05vw,17px);
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand);text-decoration:none;}
+  a:hover,a:focus{color:var(--accent);}
+  ul{list-style:none;}
+  .wrap{width:min(1160px,92vw);margin:0 auto;}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:.5em;
+    padding:.72em 1.5em;border-radius:999px;border:1px solid transparent;
+    font-size:.95rem;font-weight:600;cursor:pointer;transition:.25s ease;
+    background:var(--brand);color:#fff;
+  }
+  .btn:hover,.btn:focus{background:var(--brand-dark);color:#fff;transform:translateY(-2px);}
+  .btn.ghost{background:transparent;color:var(--brand);border-color:var(--brand);}
+  .btn.ghost:hover,.btn.ghost:focus{background:var(--brand-light);color:var(--brand-dark);}
+  .btn.accent{background:var(--accent);}
+  .btn.accent:hover,.btn.accent:focus{background:#a8551f;color:#fff;}
+
+  /* ============ Header ============ */
+  header.site-header{
+    position:sticky;top:0;z-index:100;
+    background:rgba(245,249,252,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;}
+  .logo{
+    display:flex;align-items:center;gap:.55rem;
+    font-size:clamp(1.05rem,1.6vw,1.35rem);
+    font-weight:800;letter-spacing:.02em;color:var(--brand-dark);
+  }
+  .logo:hover,.logo:focus{color:var(--accent);}
+  .logo-mark{
+    width:38px;height:38px;flex:none;border-radius:11px;
+    background:linear-gradient(135deg,var(--brand),#3f8dbb);
+    color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:800;
+  }
+  .nav-links{display:flex;align-items:center;gap:.35rem;}
+  .nav-links a{
+    padding:.5em .85em;border-radius:999px;font-size:.92rem;font-weight:500;color:var(--ink);
+    transition:.2s;
+  }
+  .nav-links a:hover,.nav-links a:focus{background:var(--brand-light);color:var(--brand-dark);}
+  .nav-links a.active{background:var(--brand);color:#fff;}
+  .nav-tools{display:flex;align-items:center;gap:.6rem;}
+  .search-box{position:relative;display:flex;align-items:center;}
+  .search-box input{
+    width:190px;max-width:44vw;padding:.52em .9em .52em 2.2em;
+    border:1px solid var(--line);border-radius:999px;background:#fff;
+    font-size:.88rem;color:var(--ink);outline:none;transition:.2s;
+  }
+  .search-box input:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(29,95,138,.14);width:230px;}
+  .search-box .ico{position:absolute;left:.75em;color:var(--muted);font-size:.9rem;}
+  .menu-btn{
+    display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+    width:42px;height:38px;cursor:pointer;font-size:1.1rem;color:var(--brand);
+  }
+  .mobile-menu{display:none;flex-direction:column;padding:.5rem 0 1rem;}
+  .mobile-menu.open{display:flex;}
+  .mobile-menu a{padding:.78em .5em;border-bottom:1px solid var(--line);font-weight:500;color:var(--ink);}
+  .mobile-menu a:last-child{border-bottom:none;}
+  .search-hint{
+    position:absolute;top:calc(100% + 8px);right:0;width:min(320px,80vw);
+    background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);
+    padding:.5rem .7rem;font-size:.85rem;color:var(--muted);display:none;z-index:20;
+  }
+  .search-hint.show{display:block;}
+  .search-hint strong{color:var(--brand-dark);}
+
+  /* ============ Hero ============ */
+  .hero{
+    position:relative;overflow:hidden;
+    background:
+      radial-gradient(900px 380px at 85% -10%, rgba(29,95,138,.18), transparent 60%),
+      linear-gradient(160deg,#eaf3f9 0%,#f5f9fc 55%,#fdf4ec 100%);
+    padding:clamp(2.6rem,6vw,5rem) 0 clamp(2.2rem,5vw,4rem);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center;}
+  .hero-badge{
+    display:inline-flex;align-items:center;gap:.45em;background:#fff;border:1px solid var(--line);
+    color:var(--brand-dark);padding:.35em .95em;border-radius:999px;font-size:.82rem;font-weight:600;margin-bottom:1.1rem;
+    box-shadow:var(--shadow);
+  }
+  .hero h1{
+    font-size:clamp(1.85rem,4.2vw,3rem);line-height:1.28;letter-spacing:.01em;
+    color:var(--brand-dark);margin-bottom:1rem;font-weight:800;
+  }
+  .hero h1 em{color:var(--accent);font-style:normal;}
+  .hero-lead{color:var(--muted);max-width:36em;margin-bottom:1.6rem;}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.9rem;}
+  .hero-stats{display:flex;flex-wrap:wrap;gap:clamp(1rem,3vw,2.6rem);}
+  .hero-stats .num{font-size:clamp(1.25rem,2.4vw,1.7rem);font-weight:800;color:var(--brand);display:block;line-height:1.2;}
+  .hero-stats .lbl{font-size:.82rem;color:var(--muted);}
+  .hero-figure{position:relative;}
+  .hero-figure img{
+    border-radius:20px;box-shadow:0 24px 50px rgba(20,60,90,.2);
+    border:6px solid #fff;aspect-ratio:4/3;object-fit:cover;
+  }
+  .hero-chip{
+    position:absolute;left:-.6rem;bottom:1.4rem;background:#fff;border-radius:14px;
+    padding:.7rem 1rem;box-shadow:var(--shadow);font-size:.82rem;color:var(--ink);
+    display:flex;align-items:center;gap:.6rem;border:1px solid var(--line);
+  }
+  .hero-chip b{color:var(--accent);font-size:1.05rem;}
+
+  /* ============ Section commons ============ */
+  section.block{padding:clamp(2.6rem,5.5vw,4.5rem) 0;}
+  .sec-head{max-width:48rem;margin-bottom:clamp(1.5rem,3vw,2.4rem);}
+  .eyebrow{
+    display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.14em;
+    color:var(--accent);text-transform:uppercase;margin-bottom:.55rem;
+  }
+  .sec-head h2{
+    font-size:clamp(1.4rem,2.7vw,2rem);line-height:1.35;color:var(--brand-dark);
+    margin-bottom:.7rem;font-weight:800;
+  }
+  .sec-head p{color:var(--muted);}
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1rem,2vw,1.5rem);}
+  .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(1rem,2vw,1.6rem);}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:clamp(1.1rem,2.2vw,1.6rem);box-shadow:0 2px 6px rgba(22,58,84,.04);
+    transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd4e3;}
+
+  /* Services */
+  .service-ico{
+    width:46px;height:46px;border-radius:12px;display:grid;place-items:center;
+    background:var(--brand-light);color:var(--brand);font-size:1.3rem;margin-bottom:.9rem;
+  }
+  .card h3{font-size:1.1rem;color:var(--brand-dark);margin-bottom:.5rem;}
+  .card p{font-size:.94rem;color:var(--muted);}
+  .card .tags{margin-top:.9rem;display:flex;flex-wrap:wrap;gap:.4rem;}
+  .tag{
+    font-size:.75rem;color:var(--brand-dark);background:var(--brand-light);
+    padding:.24em .7em;border-radius:999px;border:1px solid #cfe2ee;
+  }
+
+  /* Filter / 学科筛选 */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.5rem;}
+  .chip-btn{
+    border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;
+    padding:.48em 1.1em;font-size:.86rem;cursor:pointer;transition:.2s;font-weight:500;
+  }
+  .chip-btn:hover,.chip-btn:focus{border-color:var(--brand);color:var(--brand);}
+  .chip-btn.is-active{background:var(--brand);color:#fff;border-color:var(--brand);}
+  .discipline-card{display:flex;gap:.9rem;align-items:flex-start;}
+  .discipline-card .dot{width:10px;height:10px;border-radius:50%;background:var(--accent);margin-top:.6rem;flex:none;}
+  .discipline-card h3{font-size:1.02rem;}
+  .discipline-card p{font-size:.9rem;}
+  .empty-tip{color:var(--muted);font-size:.94rem;padding:.8rem 0;display:none;}
+
+  /* Process */
+  .process{
+    background:linear-gradient(180deg,#ffffff,#f0f6fa);
+    border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+  }
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(1rem,2vw,1.4rem);counter-reset:step;}
+  .step{position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.1rem;}
+  .step::before{
+    counter-increment:step;content:"0" counter(step);
+    font-size:1.5rem;font-weight:800;color:#c6dcea;display:block;line-height:1;margin-bottom:.6rem;
+  }
+  .step h3{font-size:1rem;margin-bottom:.4rem;color:var(--brand-dark);}
+  .step p{font-size:.88rem;color:var(--muted);}
+
+  /* Editor team */
+  .editor-card{display:flex;flex-direction:column;gap:.7rem;}
+  .editor-top{display:flex;align-items:center;gap:.85rem;}
+  .avatar{
+    width:56px;height:56px;border-radius:50%;object-fit:cover;flex:none;
+    border:2px solid var(--brand-light);
+  }
+  .editor-name{font-weight:700;color:var(--brand-dark);font-size:1rem;}
+  .editor-role{font-size:.8rem;color:var(--muted);}
+  .editor-card p{font-size:.9rem;}
+  .editor-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.82rem;color:var(--muted);margin-top:.3rem;flex-wrap:wrap;}
+  .like-btn{
+    border:1px solid var(--line);background:#fff;border-radius:999px;padding:.36em .9em;cursor:pointer;
+    font-size:.82rem;color:var(--brand-dark);display:inline-flex;align-items:center;gap:.4em;transition:.2s;
+  }
+  .like-btn:hover,.like-btn:focus{border-color:var(--accent);color:var(--accent);}
+  .like-btn.liked{background:var(--accent-light);border-color:var(--accent);color:var(--accent);font-weight:700;}
+
+  /* FAQ */
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden;}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:none;padding:1rem 1.15rem;
+    font-size:.98rem;font-weight:600;color:var(--brand-dark);cursor:pointer;
+    display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  }
+  .faq-q:hover,.faq-q:focus{background:var(--brand-light);}
+  .faq-q .plus{transition:transform .25s;color:var(--brand);font-size:1.15rem;line-height:1;}
+  .faq-item.open .faq-q .plus{transform:rotate(45deg);}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.15rem;}
+  .faq-item.open .faq-a{padding-bottom:1rem;}
+  .faq-a p{font-size:.92rem;color:var(--muted);}
+
+  /* News */
+  .news-list{display:grid;gap:.9rem;}
+  .news-item{
+    display:grid;grid-template-columns:auto 1fr auto;gap:1rem;align-items:center;
+    background:#fff;border:1px solid var(--line);border-radius:12px;padding:.95rem 1.1rem;
+    transition:.2s;
+  }
+  .news-item:hover,.news-item:focus-within{border-color:#bcd4e3;box-shadow:var(--shadow);}
+  .news-date{font-size:.8rem;color:var(--muted);font-weight:600;white-space:nowrap;}
+  .news-item h3{font-size:.98rem;color:var(--brand-dark);font-weight:700;}
+  .news-item p{font-size:.86rem;color:var(--muted);}
+  .news-tag{font-size:.74rem;background:var(--accent-light);color:#9c511f;padding:.2em .65em;border-radius:999px;white-space:nowrap;}
+
+  /* CTA */
+  .cta{
+    background:linear-gradient(135deg,var(--brand-dark),var(--brand) 60%,#3f8dbb);
+    color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);
+    display:grid;grid-template-columns:1.4fr auto;gap:1.5rem;align-items:center;margin:0 auto;
+  }
+  .cta h2{color:#fff;font-size:clamp(1.3rem,2.5vw,1.85rem);margin-bottom:.5rem;}
+  .cta p{color:#d8eaf5;font-size:.95rem;}
+  .cta .btn.accent{box-shadow:0 10px 24px rgba(0,0,0,.22);}
+
+  /* Footer */
+  footer.site-footer{background:#12303f;color:#c9dbe6;padding:clamp(2.2rem,4vw,3.2rem) 0 1.4rem;margin-top:clamp(2rem,4vw,3rem);}
+  .footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:clamp(1.2rem,3vw,2rem);}
+  footer h3{color:#fff;font-size:.98rem;margin-bottom:.85rem;}
+  footer p,footer li,footer a{font-size:.87rem;color:#a9c4d4;}
+  footer a:hover,footer a:focus{color:#fff;}
+  .footer-brand .logo{color:#fff;margin-bottom:.7rem;}
+  .footer-brand p{max-width:22em;}
+  .footer-links li{margin-bottom:.45rem;}
+  .footer-bottom{
+    border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+    display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;font-size:.8rem;color:#8aa8ba;
+  }
+  .footer-tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.7rem;}
+  .footer-tags span{font-size:.75rem;background:rgba(255,255,255,.08);padding:.2em .65em;border-radius:999px;}
+
+  /* Toast & modal */
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+    background:var(--brand-dark);color:#fff;padding:.7em 1.4em;border-radius:999px;
+    font-size:.88rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:300;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+  .modal-mask{
+    position:fixed;inset:0;background:rgba(10,30,45,.55);display:none;place-items:center;
+    z-index:400;padding:1rem;
+  }
+  .modal-mask.show{display:grid;}
+  .modal{
+    background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.6rem;
+    box-shadow:0 30px 60px rgba(0,0,0,.3);position:relative;
+  }
+  .modal h3{color:var(--brand-dark);margin-bottom:.6rem;font-size:1.15rem;}
+  .modal p{font-size:.92rem;color:var(--muted);margin-bottom:1.2rem;}
+  .modal .close{
+    position:absolute;right:.9rem;top:.6rem;border:none;background:none;font-size:1.4rem;
+    color:var(--muted);cursor:pointer;line-height:1;
+  }
+  .modal .close:hover,.modal .close:focus{color:var(--accent);}
+
+  .back-top{
+    position:fixed;right:1.1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+    background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+    box-shadow:var(--shadow);display:none;place-items:center;z-index:250;transition:.2s;
+  }
+  .back-top.show{display:grid;}
+  .back-top:hover,.back-top:focus{background:var(--brand-dark);}
+
+  .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease;}
+  .reveal.in{opacity:1;transform:none;}
+
+  /* ============ Media ============ */
+  @media (max-width:1024px){
+    .nav-links{display:none;}
+    .menu-btn{display:inline-grid;place-items:center;}
+    .grid-3{grid-template-columns:repeat(2,1fr);}
+    .steps{grid-template-columns:repeat(2,1fr);}
+    .hero-grid{grid-template-columns:1fr;}
+    .hero-figure{order:-1;}
+    .footer-grid{grid-template-columns:1fr 1fr;}
+    .cta{grid-template-columns:1fr;}
+  }
+  @media (max-width:768px){
+    .grid-3,.grid-2,.steps{grid-template-columns:1fr;}
+    .news-item{grid-template-columns:1fr;}
+    .news-tag{justify-self:start;}
+    .search-box input{width:120px;}
+    .search-box input:focus{width:140px;}
+    .hero-stats{gap:1.1rem 1.6rem;}
+    .footer-grid{grid-template-columns:1fr;}
+    .hero-chip{position:static;margin-top:.8rem;display:inline-flex;}
+    .nav-tools .btn.search-open{display:none;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <div class="nav-bar">
+      <a href="#top" class="logo" aria-label="无忧润色51runse 首页">
+        <span class="logo-mark">51</span>
+        无忧润色51runse
+      </a>
+      <nav class="nav-links" aria-label="主导航">
+        <a href="#services">润色服务</a>
+        <a href="#disciplines">学科匹配</a>
+        <a href="#process">服务流程</a>
+        <a href="#editors">编辑团队</a>
+        <a href="#faq">常见问题</a>
+        <a href="#news">润色观察</a>
+      </nav>
+      <div class="nav-tools">
+        <div class="search-box">
+          <span class="ico" aria-hidden="true">&#128269;</span>
+          <input id="siteSearch" type="search" placeholder="搜索服务或学科" aria-label="站内搜索">
+          <div class="search-hint" id="searchHint" role="status" aria-live="polite"></div>
+        </div>
+        <button class="menu-btn" id="menuBtn" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mobileMenu">&#9776;</button>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobileMenu" aria-label="移动端导航">
+      <a href="#services">润色服务</a>
+      <a href="#disciplines">学科匹配</a>
+      <a href="#process">服务流程</a>
+      <a href="#editors">编辑团队</a>
+      <a href="#faq">常见问题</a>
+      <a href="#news">润色观察</a>
+      <a href="#contact">联系无忧润色51runse</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-badge">&#10003; 资深学科编辑 &#183; 语言与逻辑双审</span>
+        <h1>无忧润色51runse，让每一份中文论文<em>被准确读懂</em></h1>
+        <p class="hero-lead">
+          无忧润色51runse专注中文论文润色与学术语言润色，面向高校师生、科研院所与医疗团队，
+          提供从语言打磨、结构梳理到投稿支持的全流程服务。我们相信，好的研究值得被清晰表达。
+        </p>
+        <div class="hero-actions">
+          <a class="btn accent" href="#services">查看润色服务</a>
+          <a class="btn ghost" href="#process">了解服务流程</a>
+        </div>
+        <div class="hero-stats">
+          <div><span class="num">12,800+</span><span class="lbl">累计润色稿件</span></div>
+          <div><span class="num">260+</span><span class="lbl">签约学科编辑</span></div>
+          <div><span class="num">98.6%</span><span class="lbl">返修满意度</span></div>
+        </div>
+      </div>
+      <div class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=900&q=80"
+             alt="无忧润色51runse学术编辑在书桌前逐句修订中文论文">
+        <div class="hero-chip"><b>3</b> 位编辑交叉审校，语言问题当日反馈</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="block" id="services">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">润色服务</span>
+        <h2>围绕中文论文的四类核心润色服务</h2>
+        <p>无忧润色51runse按论文所处阶段拆分服务，从初稿语言到投稿前审读，每一环都有明确交付标准与修改留痕。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card reveal">
+          <div class="service-ico" aria-hidden="true">&#9998;</div>
+          <h3>基础语言润色</h3>
+          <p>针对语句通顺、术语统一、标点规范与段落衔接进行逐句修订，消除口语化与冗余表达，让论文符合学术书面语体。</p>
+          <div class="tags"><span class="tag">逐句修订</span><span class="tag">术语统一</span><span class="tag">3 个工作日</span></div>
+        </article>
+        <article class="card reveal">
+          <div class="service-ico" aria-hidden="true">&#128218;</div>
+          <h3>深度学术润色</h3>
+          <p>在语言修订基础上梳理论证顺序、段落主题句与逻辑连接，强化研究问题、方法与结论之间的呼应关系。</p>
+          <div class="tags"><span class="tag">逻辑梳理</span><span class="tag">结构建议</span><span class="tag">5 个工作日</span></div>
+        </article>
+        <article class="card reveal">
+          <div class="service-ico" aria-hidden="true">&#127760;</div>
+          <h3>中译英学术润色</h3>
+          <p>由中英文双语编辑完成译写，再经英文母语编辑复核，兼顾原意准确与英文学术表达习惯，适合国际期刊投稿。</p>
+          <div class="tags"><span class="tag">双语编辑</span><span class="tag">母语复核</span><span class="tag">7 个工作日</span></div>
+        </article>
+        <article class="card reveal">
+          <div class="service-ico" aria-hidden="true">&#128203;</div>
+          <h3>投稿材料支持</h3>
+          <p>协助整理摘要、关键词、Cover Letter 与图注表注，检查格式与参考文献著录是否符合目标期刊要求。</p>
+          <div class="tags"><span class="tag">Cover Letter</span><span class="tag">格式检查</span><span class="tag">48 小时加急</span></div>
+        </article>
+        <article class="card reveal">
+          <div class="service-ico" aria-hidden="true">&#128200;</div>
+          <h3>返修回复润色</h3>
+          <p>针对审稿意见逐条润色 Response Letter，帮助作者清晰表达修改内容与理由，减少沟通歧义与二次返修。</p>
+          <div class="tags"><span class="tag">逐条回应</span><span class="tag">语气把控</span><span class="tag">4 个工作日</span></div>
+        </article>
+        <article class="card reveal">
+          <div class="service-ico" aria-hidden="true">&#128221;</div>
+          <h3>学位论文定稿</h3>
+          <p>面向硕博学位论文的全文通读，统一章节标题层级、图表编号与前后表述，配合答辩前的语言最终确认。</p>
+          <div class="tags"><span class="tag">全文通读</span><span class="tag">体例统一</span><span class="tag">按字数计价</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Disciplines -->
+  <section class="block" id="disciplines" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">学科匹配</span>
+        <h2>按学科匹配编辑，润色才真正贴合论文语境</h2>
+        <p>无忧润色51runse将编辑按研究领域分组，作者提交稿件后由系统推荐同学科编辑，避免跨领域改写造成术语偏差。点击下方标签筛选学科方向。</p>
+      </div>
+      <div class="filter-bar" id="disciplineFilter" role="tablist" aria-label="学科方向筛选">
+        <button class="chip-btn is-active" data-field="all" role="tab" aria-selected="true">全部方向</button>
+        <button class="chip-btn" data-field="life" role="tab" aria-selected="false">生命医学</button>
+        <button class="chip-btn" data-field="eng" role="tab" aria-selected="false">工程技术</button>
+        <button class="chip-btn" data-field="soc" role="tab" aria-selected="false">人文社科</button>
+        <button class="chip-btn" data-field="mgmt" role="tab" aria-selected="false">经管商科</button>
+      </div>
+      <div class="grid-2" id="disciplineList">
+        <article class="card discipline-card" data-field="life">
+          <div class="dot" aria-hidden="true"></div>
+          <div>
+            <h3>临床医学与公共卫生</h3>
+            <p>熟悉诊断描述、疗效指标与统计报告的书面表达，编辑团队含三甲医院科研岗与医学编辑，重点关注研究设计与结果表述的一致性。</p>
+          </div>
+        </article>
+        <article class="card discipline-card" data-field="eng">
+          <div class="dot" aria-hidden="true"></div>
+          <div>
+            <h3>材料与化学工程</h3>
+            <p>擅长材料制备、表征方法与性能讨论部分的语言整理，帮助作者把实验条件、对照设置与结论边界写清楚。</p>
+          </div>
+        </article>
+        <article class="card discipline-card" data-field="soc">
+          <div class="dot" aria-hidden="true"></div>
+          <div>
+            <h3>教育学与社会学</h3>
+            <p>关注理论框架、访谈编码与案例分析的语言准确性，润色时保留作者的观点立场，仅优化论证推进方式。</p>
+          </div>
+        </article>
+        <article class="card discipline-card" data-field="mgmt">
+          <div class="dot" aria-hidden="true"></div>
+          <div>
+            <h3>工商管理与金融</h3>
+            <p>熟悉回归结果解释、假设检验表述与案例研究的写作规范，协助作者避免结论外推与因果表述过强。</p>
+          </div>
+        </article>
+        <article class="card discipline-card" data-field="eng">
+          <div class="dot" aria-hidden="true"></div>
+          <div>
+            <h3>计算机与人工智能</h3>
+            <p>针对算法描述、实验对比与消融分析进行语言润色，统一模型命名、指标缩写与数据集引用格式。</p>
+          </div>
+        </article>
+        <article class="card discipline-card" data-field="life">
+          <div class="dot" aria-hidden="true"></div>
+          <div>
+            <h3>生命科学与农学</h3>
+            <p>覆盖分子实验、组学分析与田间试验类稿件，注重物种名、基因名与实验重复描述的书写作答规范。</p>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="disciplineEmpty">该方向暂无展示条目，可联系无忧润色51runse获取同领域编辑简历。</p>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section class="block process" id="process">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">服务流程</span>
+        <h2>四步完成一次可追溯的中文论文润色</h2>
+        <p>无忧润色51runse坚持修改留痕与编辑实名，作者可随时查看每处改动的理由，避免“改了但不知道为什么改”。</p>
+      </div>
+      <div class="steps">
+        <div class="step reveal">
+          <h3>提交稿件</h3>
+          <p>上传 Word 稿件并填写研究方向、目标期刊与期望交付时间，系统自动提示格式检查结果。</p>
+        </div>
+        <div class="step reveal">
+          <h3>匹配编辑</h3>
+          <p>按学科标签与语种需求推荐编辑，作者可查看编辑履历并确认，特殊方向支持指定编辑。</p>
+        </div>
+        <div class="step reveal">
+          <h3>双审润色</h3>
+          <p>主编辑完成逐句修订，交叉审校编辑复核术语与逻辑，重要改动以批注形式说明。</p>
+        </div>
+        <div class="step reveal">
+          <h3>交付答疑</h3>
+          <p>交付修订稿与修改说明，提供 30 天内同稿追问答疑，返修阶段可申请编辑继续支持。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Editors -->
+  <section class="block" id="editors">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">编辑团队</span>
+        <h2>与作者长期合作的学科编辑</h2>
+        <p>无忧润色51runse的编辑均具备研究生以上学历与两年以上学术写作或编辑经验，以下为部分常驻编辑简介。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card editor-card reveal">
+          <div class="editor-top">
+            <img class="avatar" src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80" alt="医学方向编辑林清禾的头像照片">
+            <div>
+              <div class="editor-name">林清禾</div>
+              <div class="editor-role">医学编辑 · 临床研究方向</div>
+            </div>
+          </div>
+          <p>医学硕士，曾参与多项临床队列研究的文稿整理，擅长疗效指标与统计结果的中文表述，累计润色医学稿件 1900 余篇。</p>
+          <div class="editor-meta">
+            <span>专注：临床医学 / 公共卫生</span>
+            <button class="like-btn" data-likes="326" aria-pressed="false">&#10084; <span>326</span></button>
+          </div>
+        </article>
+        <article class="card editor-card reveal">
+          <div class="editor-top">
+            <img class="avatar" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80" alt="工程方向编辑周砚舟的头像照片">
+            <div>
+              <div class="editor-name">周砚舟</div>
+              <div class="editor-role">工程编辑 · 材料与化工方向</div>
+            </div>
+          </div>
+          <p>材料学博士，熟悉实验类论文的写法与常见表达误区，善于帮作者区分“现象描述”与“机制推测”的边界。</p>
+          <div class="editor-meta">
+            <span>专注：材料 / 化学工程</span>
+            <button class="like-btn" data-likes="284" aria-pressed="false">&#10084; <span>284</span></button>
+          </div>
+        </article>
+        <article class="card editor-card reveal">
+          <div class="editor-top">
+            <img class="avatar" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=80" alt="人文社科方向编辑苏未晞的头像照片">
+            <div>
+              <div class="editor-name">苏未晞</div>
+              <div class="editor-role">社科编辑 · 教育与传播方向</div>
+            </div>
+          </div>
+          <p>传播学硕士，长期为高校作者润色调研报告与质性研究论文，重视作者原意与行文节奏，反对过度修饰。</p>
+          <div class="editor-meta">
+            <span>专注：教育学 / 社会学</span>
+            <button class="like-btn" data-likes="412" aria-pressed="false">&#10084; <span>412</span></button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why us -->
+  <section class="block" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">选择理由</span>
+        <h2>为什么作者愿意把稿件交给无忧润色51runse</h2>
+        <p>润色不是把文字变漂亮，而是让研究的价值更准确地被理解。我们把可控、可信、可追问作为服务底线。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card reveal">
+          <h3>修改全程留痕</h3>
+          <p>每处改动附带批注说明，作者可接受或回退，避免润色后无法判断原句与改句差异。修订模式交付，来源清晰。</p>
+        </article>
+        <article class="card reveal">
+          <h3>不替作者做判断</h3>
+          <p>润色只优化表达与结构衔接，不介入研究结论与数据解释。涉及学术判断的部分以“建议”形式提出，由作者决定。</p>
+        </article>
+        <article class="card reveal">
+          <h3>隐私与稿件安全</h3>
+          <p>稿件仅授权给匹配编辑，内部签署保密协议，不用于任何展示或二次分发，服务结束后可按作者要求删除存档。</p>
+        </article>
+        <article class="card reveal">
+          <h3>明确交付标准</h3>
+          <p>按字数、语种与深度分级计价，交付前提供样稿试读。不同服务对应不同交付物，避免模糊承诺。</p>
+        </article>
+        <article class="card reveal">
+          <h3>返修持续支持</h3>
+          <p>投稿后收到审稿意见，可回到原编辑继续处理 Response Letter，保持术语与表述口径一致，减少来回沟通。</p>
+        </article>
+        <article class="card reveal">
+          <h3>本地化沟通</h3>
+          <p>中文客服与编辑直接沟通，无需翻译需求描述。紧急稿件支持当日响应，重要节点可预约语音沟通。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block" id="faq">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于中文论文润色的高频疑问</h2>
+        <p>以下问题来自无忧润色51runse客服与作者的真实沟通整理，点击标题即可展开查看。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">润色会改动我的研究观点吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不会。无忧润色51runse的润色范围限于语言表达、术语统一与段落衔接，涉及研究结论、数据解释与方法选择的内容仅以建议形式提出，是否采纳由作者决定。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">一份中文论文润色通常需要多久？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>基础语言润色约 3 个工作日，深度学术润色约 5 个工作日，中译英学术润色约 7 个工作日。若临近投稿节点，可选择加急通道，具体以字数与学科方向评估为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何保证编辑了解我的专业方向？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>提交稿件时填写研究方向与目标期刊，系统按学科标签推荐编辑，作者可查看编辑履历后确认。若对匹配结果有疑虑，可申请更换编辑或提供参考术语表。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">润色后投稿被拒，可以继续修改吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。作者收到审稿意见后可回到原编辑继续处理返修回复，同一稿件的术语与表述风格保持一致。返修支持按实际工作量单独评估。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">稿件隐私如何保护？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>稿件仅授权给匹配编辑，内部签署保密协议，不对外展示、不二次分发。服务结束后可按作者要求删除存档，全程不透传第三方。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section class="block" id="news" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">润色观察</span>
+        <h2>来自编辑一线的写作与投稿笔记</h2>
+        <p>无忧润色51runse编辑团队定期整理润色过程中遇到的共性问题，供作者在写作阶段提前规避。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item reveal">
+          <span class="news-date">2026-11-26</span>
+          <div>
+            <h3>摘要写作中最常见的三类表述问题</h3>
+            <p>背景过长、方法缺失、结论泛化，是中文摘要润色中出现频率最高的三类问题，编辑建议按“问题—方法—结果—意义”重排句序。</p>
+          </div>
+          <span class="news-tag">写作笔记</span>
+        </article>
+        <article class="news-item reveal">
+          <span class="news-date">2026-11-12</span>
+          <div>
+            <h3>图表标题为什么要单独润色</h3>
+            <p>图表是审稿人快速判断研究质量的入口。标题需独立说明变量、条件与单位，避免依赖正文才能理解，建议逐张核对。</p>
+          </div>
+          <span class="news-tag">编辑手记</span>
+        </article>
+        <article class="news-item reveal">
+          <span class="news-date">2026-10-30</span>
+          <div>
+            <h3>返修回复中的语气把握</h3>
+            <p>对审稿意见的回应应具体、可核查，避免“已修改”这类笼统表述。逐条说明改在哪、为何改，能显著降低二次返修概率。</p>
+          </div>
+          <span class="news-tag">投稿支持</span>
+        </article>
+        <article class="news-item reveal">
+          <span class="news-date">2026-10-18</span>
+          <div>
+            <h3>术语表：让润色更贴合你的研究</h3>
+            <p>提交稿件时附上一份自用术语表，说明专有名词与缩写习惯，能减少编辑往返确认，也能提升润色结果的一致性。</p>
+          </div>
+          <span class="news-tag">实用建议</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / Contact -->
+  <section class="block" id="contact">
+    <div class="wrap">
+      <div class="cta reveal">
+        <div>
+          <h2>把稿件交给无忧润色51runse，从语言开始靠近目标期刊</h2>
+          <p>提交论文方向与字数，即可获得编辑匹配建议与交付周期评估。重要稿件建议预留至少一周润色时间。</p>
+        </div>
+        <div style="display:flex;gap:.7rem;flex-wrap:wrap;">
+          <button class="btn accent" id="submitBtn">获取润色方案</button>
+          <button class="btn ghost" id="shareBtn" style="background:#fff;">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo"><span class="logo-mark">51</span>无忧润色51runse</div>
+        <p>专注中文论文润色、学术语言润色与投稿支持，让研究的表达与研究本身同样可靠。</p>
+        <div class="footer-tags">
+          <span>论文润色</span><span>学术润色</span><span>英文润色</span><span>投稿支持</span>
+        </div>
+      </div>
+      <div>
+        <h3>服务</h3>
+        <ul class="footer-links">
+          <li><a href="#services">基础语言润色</a></li>
+          <li><a href="#services">深度学术润色</a></li>
+          <li><a href="#services">中译英学术润色</a></li>
+          <li><a href="#services">返修回复润色</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>了解</h3>
+        <ul class="footer-links">
+          <li><a href="#disciplines">学科匹配</a></li>
+          <li><a href="#process">服务流程</a></li>
+          <li><a href="#editors">编辑团队</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系</h3>
+        <ul class="footer-links">
+          <li>咨询热线：400-000-5100</li>
+          <li>工作时间：周一至周六 9:00–18:00</li>
+          <li>稿件咨询：service@51runse.example.com</li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&#169; 2026 无忧润色51runse 学术语言服务</span>
+      <span>本页内容为品牌服务介绍，具体交付以实际沟通确认为准</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close" id="modalClose" aria-label="关闭弹窗">&#215;</button>
+    <h3 id="modalTitle">获取润色方案</h3>
+    <p id="modalBody">请准备稿件字数、学科方向与目标期刊信息，联系无忧润色51runse客服即可获得编辑匹配建议与交付周期评估。热线 400-000-5100，工作日 9:00–18:00。</p>
+    <button class="btn" id="modalOk">我知道了</button>
+  </div>
+</div>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">&#8593;</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var menuBtn = document.getElementById('menuBtn');
+  var mobileMenu = document.getElementById('mobileMenu');
+  menuBtn.addEventListener('click', function(){
+    var open = mobileMenu.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.innerHTML = open ? '&#10005;' : '&#9776;';
+  });
+  mobileMenu.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mobileMenu.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.innerHTML = '&#9776;';
+    });
+  });
+
+  /* 搜索前端提示 + 过滤反馈 */
+  var searchInput = document.getElementById('siteSearch');
+  var searchHint = document.getElementById('searchHint');
+  var keywords = ['润色','论文','学术','英文','投稿','医学','材料','教育','金融','计算机','返修','摘要','编辑','学位论文','中译英'];
+  var searchTimer;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    var v = this.value.trim();
+    if(!v){
+      searchHint.classList.remove('show');
+      searchHint.innerHTML = '';
+      return;
+    }
+    searchTimer = setTimeout(function(){
+      var hit = keywords.filter(function(k){ return k.indexOf(v) !== -1 || v.indexOf(k) !== -1; });
+      if(hit.length){
+        searchHint.innerHTML = '已为你找到相关内容：<strong>' + hit.slice(0,4).join('、') + '</strong>，可在“润色服务”中查看。';
+      }else{
+        searchHint.innerHTML = '暂未匹配到“<strong>' + v.replace(/[<>&]/g,'') + '</strong>”，可尝试“润色”“投稿”或“医学”。';
+      }
+      searchHint.classList.add('show');
+    }, 260);
+  });
+  document.addEventListener('click', function(e){
+    if(!e.target.closest('.search-box')) searchHint.classList.remove('show');
+  });
+
+  /* 学科标签筛选 */
+  var filterBar = document.getElementById('disciplineFilter');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#disciplineList .discipline-card'));
+  var emptyTip = document.getElementById('disciplineEmpty');
+  filterBar.addEventListener('click', function(e){
+    var btn = e.target.closest('.chip-btn');
+    if(!btn) return;
+    filterBar.querySelectorAll('.chip-btn').forEach(function(b){
+      b.classList.remove('is-active');
+      b.setAttribute('aria-selected','false');
+    });
+    btn.classList.add('is-active');
+    btn.setAttribute('aria-selected','true');
+    var field = btn.getAttribute('data-field');
+    var shown = 0;
+    cards.forEach(function(card){
+      var match = field === 'all' || card.getAttribute('data-field') === field;
+      card.style.display = match ? '' : 'none';
+      if(match) shown++;
+    });
+    emptyTip.style.display = shown ? 'none' : 'block';
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-likes'), 10);
+      var span = btn.querySelector('span');
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      span.textContent = liked ? (base + 1) : base;
+      showToast(liked ? '已为这位编辑点赞' : '已取消点赞');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        other.querySelector('.faq-a').style.maxHeight = null;
+      });
+      if(!open){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 弹窗 */
+  var mask = document.getElementById('modalMask');
+  var modalBody = document.getElementById('modalBody');
+  function openModal(text){
+    modalBody.textContent = text;
+    mask.classList.add('show');
+  }
+  function closeModal(){ mask.classList.remove('show'); }
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    openModal('请准备稿件字数、学科方向与目标期刊信息，联系无忧润色51runse客服即可获得编辑匹配建议与交付周期评估。热线 400-000-5100，工作日 9:00–18:00。');
+  });
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  document.getElementById('modalOk').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  /* 复制链接 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制');
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    }else{
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast('本页链接已复制'); }
+    catch(err){ showToast('请手动复制浏览器地址'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ backTop.classList.add('show'); }
+    else{ backTop.classList.remove('show'); }
+  });
+  backTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* 滚动显现 */
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+  }else{
+    document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+</html>
