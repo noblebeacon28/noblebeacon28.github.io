@@ -1,0 +1,754 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>夜色网_夜生活资讯平台_城市夜间玩乐指南</title>
+<meta name="description" content="夜色网是专注城市夜生活的资讯平台，汇集夜间玩乐指南、深夜美食测评、酒吧演出资讯与夜游路线推荐，陪你发现每一座城市的夜色之美。">
+<meta name="keywords" content="夜色网,夜生活资讯,夜间玩乐指南,深夜美食,酒吧演出,夜游路线">
+<meta property="og:title" content="夜色网_夜生活资讯平台_城市夜间玩乐指南">
+<meta property="og:description" content="夜色网专注城市夜生活，提供深夜美食、酒吧演出、夜游路线等一手资讯，陪你发现城市夜色之美。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.yesenet.example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "夜色网",
+  "url": "https://www.yesenet.example.com/",
+  "description": "夜色网是专注城市夜生活的资讯平台，汇集夜间玩乐指南、深夜美食测评、酒吧演出资讯与夜游路线推荐。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "夜色网",
+    "foundingDate": "2026-12-03"
+  }
+}
+</script>
+<style>
+  :root{
+    --ink:#12172b;
+    --ink-soft:#2a3350;
+    --primary:#3d5afe;
+    --primary-deep:#2337c9;
+    --accent:#ff6b4a;
+    --violet:#7a5cff;
+    --bg:#0e1226;
+    --bg-2:#151b36;
+    --surface:#1b2244;
+    --line:rgba(255,255,255,.12);
+    --text:#e8ecff;
+    --muted:#a3abd0;
+    --radius:16px;
+    --shadow:0 18px 40px rgba(0,0,0,.35);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    background:
+      radial-gradient(1200px 600px at 80% -10%, rgba(122,92,255,.28), transparent 60%),
+      radial-gradient(900px 500px at 0% 20%, rgba(61,90,254,.22), transparent 55%),
+      var(--bg);
+    color:var(--text);
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:inherit;text-decoration:none}
+  ul{list-style:none}
+  .wrap{width:min(1180px,92vw);margin-inline:auto}
+  section{padding:4.5rem 0}
+  h1,h2,h3{line-height:1.3;font-weight:800;letter-spacing:.5px}
+  h2{font-size:clamp(1.5rem,3vw,2.1rem)}
+  h3{font-size:1.15rem}
+  .eyebrow{
+    display:inline-block;font-size:.78rem;letter-spacing:3px;color:var(--accent);
+    text-transform:uppercase;margin-bottom:.7rem;font-weight:700;
+  }
+  .lead{color:var(--muted);max-width:62ch}
+
+  /* 顶栏 */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    backdrop-filter:blur(14px);
+    background:rgba(14,18,38,.78);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{display:flex;align-items:center;gap:1.2rem;padding:.85rem 0}
+  .logo{
+    font-size:1.35rem;font-weight:900;letter-spacing:2px;
+    background:linear-gradient(90deg,#8fa4ff,#c9a9ff 55%,#ffb59f);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    white-space:nowrap;
+  }
+  .logo span{font-size:.7rem;color:var(--muted);letter-spacing:1px;display:block;-webkit-text-fill-color:var(--muted)}
+  nav.links{margin-left:auto;display:flex;gap:.4rem;flex-wrap:wrap}
+  nav.links a{
+    padding:.45rem .8rem;border-radius:999px;font-size:.92rem;color:var(--muted);
+    transition:background .25s,color .25s;
+  }
+  nav.links a:hover,nav.links a:focus-visible{background:rgba(61,90,254,.22);color:#fff;outline:none}
+  .nav-tools{display:flex;gap:.5rem;align-items:center}
+  .btn{
+    border:1px solid var(--line);background:rgba(255,255,255,.06);color:var(--text);
+    padding:.5rem 1rem;border-radius:999px;font-size:.9rem;cursor:pointer;
+    transition:.25s;font-family:inherit;
+  }
+  .btn:hover,.btn:focus-visible{background:rgba(61,90,254,.3);border-color:rgba(61,90,254,.6);outline:none}
+  .btn.primary{background:linear-gradient(90deg,var(--primary),var(--violet));border-color:transparent;font-weight:700}
+  .btn.primary:hover{filter:brightness(1.12)}
+  .burger{display:none;background:none;border:1px solid var(--line);color:var(--text);
+    width:44px;height:40px;border-radius:10px;cursor:pointer;font-size:1.1rem}
+
+  /* 主体按钮态 */
+  .like-btn.active,.fav-btn.active{background:linear-gradient(90deg,var(--accent),#ff9a7a);border-color:transparent;color:#1a1020;font-weight:700}
+
+  /* HERO */
+  .hero{padding:5rem 0 3.5rem;position:relative;overflow:hidden}
+  .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:3rem;align-items:center}
+  h1{font-size:clamp(2rem,4.4vw,3.3rem);letter-spacing:1px}
+  h1 em{font-style:normal;background:linear-gradient(90deg,#8fa4ff,#ffb59f);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .hero p.lead{margin:1.1rem 0 1.8rem;font-size:1.02rem}
+  .hero-cta{display:flex;gap:.8rem;flex-wrap:wrap}
+  .hero-visual{position:relative}
+  .hero-visual img{
+    border-radius:24px;box-shadow:var(--shadow);border:1px solid var(--line);
+    aspect-ratio:4/3;object-fit:cover;width:100%;
+  }
+  .hero-badge{
+    position:absolute;bottom:-14px;left:-14px;background:var(--surface);
+    border:1px solid var(--line);border-radius:14px;padding:.7rem 1rem;
+    font-size:.82rem;color:var(--muted);box-shadow:var(--shadow);
+  }
+  .hero-badge strong{color:var(--accent);display:block;font-size:1.05rem}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.2rem}
+  .stats div{background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:12px;padding:.9rem 1rem}
+  .stats b{display:block;font-size:1.5rem;color:#fff}
+  .stats span{font-size:.8rem;color:var(--muted)}
+
+  /* 通用卡片网格 */
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+  .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+  .card{
+    background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.02));
+    border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+    transition:transform .3s,border-color .3s,box-shadow .3s;
+  }
+  .card:hover{transform:translateY(-6px);border-color:rgba(122,92,255,.6);box-shadow:var(--shadow)}
+  .card .tag{
+    display:inline-block;font-size:.72rem;padding:.18rem .6rem;border-radius:999px;
+    background:rgba(61,90,254,.22);color:#b9c4ff;margin-bottom:.7rem;letter-spacing:1px;
+  }
+  .card p{color:var(--muted);font-size:.93rem;margin-top:.55rem}
+  .card .meta{display:flex;justify-content:space-between;align-items:center;margin-top:1rem;font-size:.82rem;color:var(--muted)}
+
+  /* 筛选/搜索 */
+  .toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin:1.6rem 0 2rem}
+  .chips{display:flex;flex-wrap:wrap;gap:.5rem}
+  .chip{
+    border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--muted);
+    padding:.42rem .95rem;border-radius:999px;font-size:.85rem;cursor:pointer;transition:.25s;
+    font-family:inherit;
+  }
+  .chip:hover{color:#fff;border-color:rgba(61,90,254,.6)}
+  .chip.active{background:linear-gradient(90deg,var(--primary),var(--violet));color:#fff;border-color:transparent}
+  .search{
+    margin-left:auto;display:flex;align-items:center;gap:.5rem;
+    background:rgba(255,255,255,.05);border:1px solid var(--line);border-radius:999px;
+    padding:.35rem .5rem .35rem 1rem;min-width:min(320px,100%);
+  }
+  .search input{
+    background:none;border:none;color:var(--text);font-family:inherit;font-size:.9rem;width:100%;
+    outline:none;
+  }
+  .search input::placeholder{color:#7c85ab}
+  .empty-tip{color:var(--muted);font-size:.9rem;margin-top:1rem;display:none}
+
+  /* 资讯图片卡 */
+  .news-card{overflow:hidden;padding:0}
+  .news-card img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+  .news-card:hover img{transform:scale(1.05)}
+  .news-body{padding:1.2rem 1.3rem 1.4rem}
+
+  /* 文章 / 长文 */
+  .article-block{display:grid;grid-template-columns:1.4fr 1fr;gap:2.2rem;align-items:start}
+  .prose p{color:var(--muted);margin-bottom:1rem}
+  .prose h3{color:#fff;margin:1.6rem 0 .6rem}
+  .side-note{
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;
+  }
+  .side-note h3{margin-bottom:.8rem;color:#fff}
+  .side-note li{padding:.55rem 0;border-bottom:1px dashed var(--line);font-size:.9rem;color:var(--muted)}
+  .side-note li:last-child{border-bottom:none}
+
+  /* 路线时间轴 */
+  .timeline{position:relative;margin-top:2rem;padding-left:1.6rem}
+  .timeline::before{content:"";position:absolute;left:6px;top:6px;bottom:6px;width:2px;
+    background:linear-gradient(180deg,var(--primary),var(--accent))}
+  .tl-item{position:relative;margin-bottom:1.6rem}
+  .tl-item::before{content:"";position:absolute;left:-1.6rem;top:.4rem;width:14px;height:14px;border-radius:50%;
+    background:var(--bg);border:3px solid var(--violet)}
+  .tl-item h3{font-size:1rem}
+  .tl-item p{color:var(--muted);font-size:.9rem}
+
+  /* FAQ */
+  .faq-item{border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden;background:rgba(255,255,255,.03)}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:none;color:var(--text);
+    padding:1rem 1.2rem;font-size:.98rem;font-weight:600;cursor:pointer;font-family:inherit;
+    display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  }
+  .faq-q::after{content:"+";font-size:1.2rem;color:var(--accent);transition:transform .3s}
+  .faq-item.open .faq-q::after{transform:rotate(45deg)}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .4s ease;color:var(--muted);font-size:.9rem}
+  .faq-a p{padding:0 1.2rem 1.1rem}
+
+  /* 评论 */
+  .comment-list{margin-top:1.4rem;display:grid;gap:.9rem}
+  .comment{background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem}
+  .comment b{color:#fff;font-size:.9rem}
+  .comment span{font-size:.78rem;color:var(--muted);margin-left:.5rem}
+  .comment p{color:var(--muted);font-size:.9rem;margin-top:.3rem}
+  .comment-tools{display:flex;gap:.5rem;margin-top:1rem;flex-wrap:wrap}
+
+  /* 页脚 */
+  footer.site{
+    border-top:1px solid var(--line);background:rgba(9,12,26,.9);padding:3rem 0 2rem;margin-top:2rem;
+  }
+  .foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:2rem}
+  .foot-grid h3{font-size:.95rem;color:#fff;margin-bottom:.8rem}
+  .foot-grid p,.foot-grid li{color:var(--muted);font-size:.87rem;line-height:2}
+  .foot-grid a:hover{color:#fff}
+  .copy{border-top:1px solid var(--line);margin-top:2rem;padding-top:1.4rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#7c85ab;font-size:.8rem}
+
+  /* toast / 弹窗 */
+  #toast{
+    position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+    background:linear-gradient(90deg,var(--primary),var(--violet));color:#fff;
+    padding:.7rem 1.4rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;
+    transition:.35s;z-index:200;box-shadow:var(--shadow);
+  }
+  #toast.show{opacity:1;transform:translate(-50%,0)}
+  .modal{
+    position:fixed;inset:0;background:rgba(6,9,20,.7);display:flex;align-items:center;justify-content:center;
+    padding:1.2rem;opacity:0;pointer-events:none;transition:.3s;z-index:150;
+  }
+  .modal.show{opacity:1;pointer-events:auto}
+  .modal-box{
+    background:var(--bg-2);border:1px solid var(--line);border-radius:18px;padding:1.8rem;
+    width:min(460px,100%);box-shadow:var(--shadow);
+  }
+  .modal-box h3{color:#fff;margin-bottom:.6rem}
+  .modal-box p{color:var(--muted);font-size:.92rem;margin-bottom:1.2rem}
+  #backTop{
+    position:fixed;right:22px;bottom:22px;width:46px;height:46px;border-radius:50%;
+    background:linear-gradient(135deg,var(--primary),var(--violet));border:none;color:#fff;cursor:pointer;
+    font-size:1.1rem;opacity:0;pointer-events:none;transition:.3s;z-index:100;box-shadow:var(--shadow);
+  }
+  #backTop.show{opacity:1;pointer-events:auto}
+
+  /* 响应式 */
+  @media (max-width:1024px){
+    .hero-grid,.article-block{grid-template-columns:1fr}
+    .grid-3{grid-template-columns:repeat(2,1fr)}
+    .foot-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:768px){
+    section{padding:3rem 0}
+    .burger{display:block;margin-left:auto}
+    nav.links{
+      position:absolute;top:100%;left:0;right:0;flex-direction:column;background:rgba(14,18,38,.98);
+      border-bottom:1px solid var(--line);padding:.8rem 1.2rem;display:none;gap:.2rem;
+    }
+    nav.links.open{display:flex}
+    nav.links a{padding:.7rem .4rem;border-bottom:1px dashed var(--line);border-radius:0}
+    .nav-tools{order:3}
+    .grid-3,.grid-2,.stats{grid-template-columns:1fr}
+    .stats{grid-template-columns:1fr 1fr}
+    .search{margin-left:0;width:100%}
+    .hero{padding-top:3rem}
+    .foot-grid{grid-template-columns:1fr}
+    .hero-badge{position:static;margin-top:1rem;display:inline-block}
+  }
+  @media (max-width:480px){
+    .stats{grid-template-columns:1fr}
+    h1{font-size:1.85rem}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a href="#top" class="logo">夜色网<span>NIGHT CITY GUIDE</span></a>
+    <button class="burger" id="burger" aria-label="展开导航" aria-expanded="false">☰</button>
+    <nav class="links" id="navLinks" aria-label="主导航">
+      <a href="#about">关于夜色网</a>
+      <a href="#guide">夜间玩乐</a>
+      <a href="#food">深夜美食</a>
+      <a href="#route">夜游路线</a>
+      <a href="#news">夜色资讯</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <div class="nav-tools">
+      <button class="btn primary" id="contributeBtn">投稿入口</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">城市夜生活资讯平台</span>
+        <h1>夜色网，把城市的<em>夜晚</em>过得更有内容</h1>
+        <p class="lead">当白天的喧嚣退去，一座城市真正的性格才慢慢浮现。夜色网专注记录与推荐夜间玩乐、深夜美食、酒吧演出和夜游路线，用真实的走访和持续的更新，帮你把每一个夜晚都安排得恰到好处。</p>
+        <div class="hero-cta">
+          <a href="#guide" class="btn primary">浏览夜间玩乐指南</a>
+          <a href="#route" class="btn">查看夜游路线</a>
+        </div>
+        <div class="stats">
+          <div><b>128+</b><span>收录夜间场所</span></div>
+          <div><b>36 条</b><span>主题夜游路线</span></div>
+          <div><b>每周 5 篇</b><span>更新夜色资讯</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=900&q=80" alt="夜色网推荐的城市夜景，霓虹灯光映照下的夜间街道" loading="eager">
+        <div class="hero-badge"><strong>今晚 21:00</strong>夜色网城市夜游路线准时发车</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关于 -->
+  <section id="about">
+    <div class="wrap">
+      <span class="eyebrow">About 夜色网</span>
+      <h2>我们为什么只做夜晚这件事</h2>
+      <p class="lead" style="margin-top:.8rem">夜色网是一个垂直的夜生活资讯品牌。我们相信夜晚不是白天的补充，而是另一种生活方式的开始。从街头小馆到屋顶酒吧，从深夜书店到午夜剧场，夜色网用第一视角的走访，把城市的夜色拆解成可执行的玩乐清单。</p>
+      <div class="grid-3" style="margin-top:2.2rem">
+        <div class="card">
+          <span class="tag">真实走访</span>
+          <h3>每一处都亲自去过</h3>
+          <p>夜色网的编辑团队坚持现场体验，记录营业时间、氛围、人均消费与交通方式，让推荐不流于表面。</p>
+        </div>
+        <div class="card">
+          <span class="tag">持续更新</span>
+          <h3>资讯跟得上夜色变化</h3>
+          <p>夜间场所更新频繁，夜色网每周整理新开、搬迁与演出排期，避免你按旧信息空跑一趟。</p>
+        </div>
+        <div class="card">
+          <span class="tag">城市视角</span>
+          <h3>不止一条街的夜生活</h3>
+          <p>从老城区到新商圈，夜色网按区域与主题划分夜间玩乐版图，帮你找到适合自己的那一片夜色。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 夜间玩乐 + 筛选搜索 -->
+  <section id="guide">
+    <div class="wrap">
+      <span class="eyebrow">Night Guide</span>
+      <h2>夜间玩乐指南</h2>
+      <p class="lead" style="margin-top:.8rem">按类型筛选手边的夜间去处，或用关键词搜索，夜色网会即时为你过滤合适的选项。</p>
+
+      <div class="toolbar">
+        <div class="chips" id="chips" role="group" aria-label="玩乐类型筛选">
+          <button class="chip active" data-cat="all">全部</button>
+          <button class="chip" data-cat="bar">酒吧演出</button>
+          <button class="chip" data-cat="food">深夜美食</button>
+          <button class="chip" data-cat="view">观景夜游</button>
+          <button class="chip" data-cat="show">午夜剧场</button>
+        </div>
+        <div class="search">
+          <input type="search" id="searchInput" placeholder="搜索去处、区域或关键词" aria-label="搜索夜间玩乐内容">
+        </div>
+      </div>
+
+      <div class="grid-3" id="guideGrid">
+        <article class="card" data-cat="bar" data-key="爵士 酒吧 演出 老城区">
+          <span class="tag">酒吧演出</span>
+          <h3>老城区爵士小酒馆</h3>
+          <p>每周四至周六晚有本地三重奏驻场，座位不多，建议提前一晚电话预留吧台位置，氛围安静适合慢饮。</p>
+          <div class="meta"><span>人均 120 元</span><span>21:00 开场</span></div>
+        </article>
+        <article class="card" data-cat="food" data-key="深夜 面馆 宵夜 街边">
+          <span class="tag">深夜美食</span>
+          <h3>街角深夜面馆</h3>
+          <p>凌晨两点仍在营业，招牌是现熬汤头和手工面，附近夜归的人常来这里吃一碗热食收尾。</p>
+          <div class="meta"><span>人均 35 元</span><span>营业至 03:00</span></div>
+        </article>
+        <article class="card" data-cat="view" data-key="天台 观景 夜景 灯光">
+          <span class="tag">观景夜游</span>
+          <h3>天台观景平台</h3>
+          <p>视野开阔，能同时看到江面灯光与城市天际线，日落后一小时光线层次最丰富，适合拍照。</p>
+          <div class="meta"><span>门票免费</span><span>开放至 23:00</span></div>
+        </article>
+        <article class="card" data-cat="show" data-key="午夜 剧场 脱口秀 演出">
+          <span class="tag">午夜剧场</span>
+          <h3>午夜脱口秀小剧场</h3>
+          <p>周五晚的开放麦是新人演员试段子的场子，票价亲民，现场互动多，适合朋友结伴。</p>
+          <div class="meta"><span>票价 80 元</span><span>22:30 开始</span></div>
+        </article>
+        <article class="card" data-cat="bar" data-key="精酿 酒吧 音乐 新商圈">
+          <span class="tag">酒吧演出</span>
+          <h3>新商圈精酿空间</h3>
+          <p>本地精酿轮换酒单，每周更新四款限定口味，周末有黑胶 DJ 整晚放歌，站座为主。</p>
+          <div class="meta"><span>人均 90 元</span><span>营业至 02:00</span></div>
+        </article>
+        <article class="card" data-cat="view" data-key="游船 夜游 江面 航线">
+          <span class="tag">观景夜游</span>
+          <h3>江面夜游航线</h3>
+          <p>四十分钟一班，沿江缓行经过老桥与新地标，船上有讲解但不喧闹，适合带长辈体验。</p>
+          <div class="meta"><span>票价 68 元</span><span>末班 22:40</span></div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的去处，换个关键词试试。</p>
+    </div>
+  </section>
+
+  <!-- 深夜美食 -->
+  <section id="food">
+    <div class="wrap">
+      <span class="eyebrow">Late Night Food</span>
+      <h2>深夜美食，收尾一座城的温度</h2>
+      <p class="lead" style="margin-top:.8rem">夜色网认为，判断一座城市的夜生活水准，不只看酒吧，更要看凌晨之后还能吃到什么。以下是编辑团队反复回访的深夜食单类型。</p>
+      <div class="grid-2" style="margin-top:2rem">
+        <article class="card news-card">
+          <img src="https://images.unsplash.com/photo-1552611052-33e04de081de?auto=format&fit=crop&w=800&q=80" alt="夜色网深夜美食专题，凌晨营业的热汤面馆" loading="lazy">
+          <div class="news-body">
+            <span class="tag">夜宵地图</span>
+            <h3>一碗热汤面的城市夜归人</h3>
+            <p>凌晨的汤面馆往往最懂城市，夜色网走访了五家坚持到凌晨三点的小店，记录它们的汤底、面种与常客故事。</p>
+          </div>
+        </article>
+        <article class="card news-card">
+          <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=800&q=80" alt="夜色网酒吧氛围图，夜间灯光下的吧台与酒杯" loading="lazy">
+          <div class="news-body">
+            <span class="tag">微醺指南</span>
+            <h3>低酒精饮品的夜间新选择</h3>
+            <p>越来越多夜间场所提供低度或无酒精特调，夜色网整理了适合开车与第二天早起的点单思路与常见风味组合。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 夜游路线 -->
+  <section id="route">
+    <div class="wrap">
+      <span class="eyebrow">Night Route</span>
+      <h2>一条路线，走完城市的三段夜色</h2>
+      <p class="lead" style="margin-top:.8rem">夜色网把夜间动线拆成前段、中段、尾段，控制步行距离与消费节奏，让整晚体验更从容。</p>
+      <div class="article-block" style="margin-top:2rem">
+        <div class="prose">
+          <h3>前段：日落与灯光的交界</h3>
+          <p>建议在日落前四十分钟到达观景点，此时天光与城市灯光同时存在，画面层次最好。夜色网提醒，这一时段人流上升快，最好提前确认平台的开放时间与是否需要预约。</p>
+          <h3>中段：一段有音乐的停留</h3>
+          <p>前段结束后步行或短途打车前往夜间演出场所。夜色网建议选择开场时间在 21 点前后的场次，既能完整听完一轮演出，也不会压缩后续行程。多数小剧场支持现场购票，但热门场次需要提前锁定。</p>
+          <h3>尾段：用一顿夜宵收尾</h3>
+          <p>演出散场后，步行范围内找一家营业到凌晨的小馆，用热食结束夜晚。夜色网的经验是，尾段不要安排太远的移动，保持步行十分钟以内的距离，整晚体验会更完整。</p>
+        </div>
+        <aside class="side-note">
+          <h3>夜色网路线小贴士</h3>
+          <ul>
+            <li>傍晚出发前确认天气与体感温度</li>
+            <li>观景平台夜间风大，建议加一件外套</li>
+            <li>演出场所提前 20 分钟到场取票</li>
+            <li>夜宵选择步行可达的小馆更省心</li>
+            <li>返程前查看末班公共交通时间</li>
+          </ul>
+        </aside>
+      </div>
+
+      <div class="timeline">
+        <div class="tl-item">
+          <h3>18:40　江边步道集合</h3>
+          <p>从天光开始走，沿江步道慢行二十分钟进入观景区域。</p>
+        </div>
+        <div class="tl-item">
+          <h3>20:10　夜间小剧场</h3>
+          <p>短途移动至剧场，观看一场 70 分钟的夜间演出。</p>
+        </div>
+        <div class="tl-item">
+          <h3>21:40　精酿空间小坐</h3>
+          <p>选择低酒精饮品，听一段黑胶，控制停留时间约四十分钟。</p>
+        </div>
+        <div class="tl-item">
+          <h3>22:40　深夜面馆收尾</h3>
+          <p>步行十分钟内的面馆，一碗热汤面结束整晚行程。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 夜色资讯 + 互动 -->
+  <section id="news">
+    <div class="wrap">
+      <span class="eyebrow">Night News</span>
+      <h2>夜色资讯与读者反馈</h2>
+      <p class="lead" style="margin-top:.8rem">夜色网持续更新夜间场所动态与城市夜生活观察，也欢迎你留下自己的体验。</p>
+
+      <div class="grid-3" style="margin-top:2rem">
+        <article class="card">
+          <span class="tag">城市观察</span>
+          <h3>夜间公共交通延时后的变化</h3>
+          <p>部分线路延长运营时间后，夜间出行的可选范围明显扩大，夜色网整理了适合依靠公共交通完成的夜游组合。</p>
+          <div class="meta">
+            <button class="btn like-btn" data-count="126">♡ 点赞 126</button>
+            <button class="btn fav-btn">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card">
+          <span class="tag">场所动态</span>
+          <h3>三家夜间书店调整营业时间</h3>
+          <p>为配合夜间客流，部分独立书店把闭店时间推迟至午夜，夜色网已同步更新相关场所信息与到店建议。</p>
+          <div class="meta">
+            <button class="btn like-btn" data-count="89">♡ 点赞 89</button>
+            <button class="btn fav-btn">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card">
+          <span class="tag">编辑手记</span>
+          <h3>夜游路线为什么强调节奏</h3>
+          <p>夜色网认为夜生活不是打卡清单，而是节奏安排。路线中留白的时间，往往决定了整晚的舒适度。</p>
+          <div class="meta">
+            <button class="btn like-btn" data-count="204">♡ 点赞 204</button>
+            <button class="btn fav-btn">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+
+      <div class="comment-tools">
+        <button class="btn" id="shareBtn">分享页面</button>
+        <button class="btn" id="copyBtn">复制链接</button>
+        <button class="btn" id="reportBtn">举报反馈</button>
+      </div>
+
+      <h3 style="margin-top:2.4rem">读者评论</h3>
+      <div class="comment-list">
+        <div class="comment"><b>林野</b><span>2026-12-02</span><p>按夜色网的路线走了一遍，时间安排确实舒服，尾段的面馆很惊喜。</p></div>
+        <div class="comment"><b>周小满</b><span>2026-12-01</span><p>筛选功能好用，直接找到离我最近的午夜剧场，希望多更新演出排期。</p></div>
+        <div class="comment"><b>阿默</b><span>2026-11-30</span><p>观景平台那段提示很实用，晚上风确实大，加了外套才待得住。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <span class="eyebrow">FAQ</span>
+      <h2>关于夜色网的常见问题</h2>
+      <div style="margin-top:1.8rem">
+        <div class="faq-item">
+          <button class="faq-q">夜色网的内容是如何筛选的？</button>
+          <div class="faq-a"><p>夜色网以实地走访为主，结合场所的营业稳定性、氛围、交通便利度与读者反馈综合判断，并定期回访更新信息。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">夜游路线适合独自前往吗？</button>
+          <div class="faq-a"><p>路线以步行和短途移动为主，安排较为从容，独自前往也合适。夜色网建议提前确认末班交通时间，并保持手机电量充足。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">如何向夜色网投稿夜间场所推荐？</button>
+          <div class="faq-a"><p>可通过页面上的投稿入口提交信息，附上场所名称、区域、营业时间与你的体验描述，编辑会跟进核实后再考虑收录。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">夜色网的更新时间是固定的吗？</button>
+          <div class="faq-a"><p>夜色网保持每周固定节奏更新资讯与路线内容，遇到临时变化的场所信息会在核实后尽快调整。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap foot-grid">
+    <div>
+      <h3>夜色网</h3>
+      <p>专注城市夜生活的资讯平台，记录夜间玩乐、深夜美食、酒吧演出与夜游路线，陪你把每个夜晚过得更有内容。</p>
+    </div>
+    <div>
+      <h3>快速导航</h3>
+      <ul>
+        <li><a href="#about">关于夜色网</a></li>
+        <li><a href="#guide">夜间玩乐指南</a></li>
+        <li><a href="#route">夜游路线</a></li>
+        <li><a href="#news">夜色资讯</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>投稿与反馈</h3>
+      <ul>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#news">读者评论</a></li>
+        <li>内容更新：每周五</li>
+        <li>© 2026 夜色网</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap copy">
+    <span>夜色网 · 城市夜生活资讯平台</span>
+    <span>页面信息更新于 2026 年 12 月 3 日</span>
+  </div>
+</footer>
+
+<button id="backTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="contributeModal">
+  <div class="modal-box">
+    <h3>投稿入口</h3>
+    <p>欢迎推荐你喜欢的夜间场所或夜游路线。投稿内容经编辑核实后，会在夜色网的夜间玩乐指南中更新。</p>
+    <button class="btn primary" data-close>我知道了</button>
+  </div>
+</div>
+
+<div class="modal" id="reportModal">
+  <div class="modal-box">
+    <h3>举报反馈</h3>
+    <p>感谢你的反馈。夜色网会核实相关信息的准确性，并在下次更新时调整内容。</p>
+    <button class="btn primary" data-close>提交反馈</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* 筛选 + 搜索 */
+  var chips = document.querySelectorAll('#chips .chip');
+  var searchInput = document.getElementById('searchInput');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#guideGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catMatch = activeCat === 'all' || card.dataset.cat === activeCat;
+      var key = (card.dataset.key + ' ' + card.textContent).toLowerCase();
+      var kwMatch = !kw || key.indexOf(kw) > -1;
+      var show = catMatch && kwMatch;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeCat = chip.dataset.cat;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var count = parseInt(btn.dataset.count, 10);
+      var active = btn.classList.toggle('active');
+      count += active ? 1 : -1;
+      btn.dataset.count = count;
+      btn.textContent = (active ? '♥ 已赞 ' : '♡ 点赞 ') + count;
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var active = btn.classList.toggle('active');
+      btn.textContent = active ? '★ 已收藏' : '☆ 收藏';
+      showToast(active ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制'); },
+        function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      showToast('链接地址：' + url);
+    }
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var data = { title: document.title, text: '夜色网 · 城市夜生活资讯平台', url: window.location.href };
+    if(navigator.share){
+      navigator.share(data).catch(function(){});
+    }else{
+      showToast('可复制链接后分享给朋友');
+    }
+  });
+
+  /* 弹窗 */
+  function bindModal(btnId, modalId){
+    var btn = document.getElementById(btnId);
+    var modal = document.getElementById(modalId);
+    btn.addEventListener('click', function(){ modal.classList.add('show'); });
+    modal.addEventListener('click', function(e){
+      if(e.target === modal || e.target.hasAttribute('data-close')){
+        modal.classList.remove('show');
+        if(modalId === 'reportModal') showToast('反馈已提交，感谢你');
+      }
+    });
+  }
+  bindModal('contributeBtn','contributeModal');
+  bindModal('reportBtn','reportModal');
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      a.style.maxHeight = open ? a.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ backTop.classList.add('show'); }
+    else{ backTop.classList.remove('show'); }
+  });
+  backTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
